@@ -30,7 +30,14 @@ jobs:
         run: npm install
 
       - name: Add Android platform
-        run: npx cap add android
+        run: cat >> android/build.gradle <<'EOF'
+
+          allprojects {
+              repositories {
+                  maven { url 'https://repo.grails.org/grails/core' }
+              }
+          }
+          EOF
 
       - name: Sync Android
         run: npx cap sync android
