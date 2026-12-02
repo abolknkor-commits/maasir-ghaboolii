@@ -1,30 +1,24 @@
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#050706" />
-  <meta name="apple-mobile-web-app-capable" content="yes" />
-  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
-  <meta name="description" content="مسیر قبولی | Masir Ghabooli — سامانه جامع مدیریت مطالعه کنکور" />
   <title>مسیر قبولی | Masir Ghabooli</title>
   <link rel="manifest" href="./manifest.json" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" />
   <style>
     :root {
-      --bg-void: #050706;
-      --bg-elevated: #0b0f0d;
-      --glass-bg: rgba(16, 24, 20, 0.62);
-      --glass-bg-strong: rgba(20, 30, 25, 0.84);
-      --glass-border: rgba(57, 255, 20, 0.16);
-      --glass-border-bright: rgba(110, 255, 196, 0.34);
+      --bg-void: #050806;
+      --glass-bg: rgba(24, 38, 31, 0.34);
+      --glass-bg-strong: rgba(18, 28, 23, 0.88);
+      --glass-border: rgba(110, 255, 196, 0.24);
       --neon-lime: #39FF14;
-      --neon-lime-soft: rgba(57, 255, 20, 0.14);
+      --neon-lime-soft: rgba(57, 255, 20, 0.15);
       --mint: #5CF2B8;
-      --mint-soft: rgba(92, 242, 184, 0.14);
-      --text-primary: #F4FBF7;
-      --text-secondary: #A5B8AE;
+      --mint-soft: rgba(92, 242, 184, 0.15);
+      --text-primary: #F5FCF8;
+      --text-secondary: #B7C9C0;
       --slogan-red: #FF3B5C;
       --warn-amber: #FFB830;
       --warn-amber-soft: rgba(255, 184, 48, 0.14);
@@ -33,21 +27,15 @@
       --radius-md: 14px;
       --radius-sm: 10px;
       --nav-height: 76px;
-      --transition-smooth: all 0.24s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      -webkit-tap-highlight-color: transparent;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
 
     html, body {
       min-height: 100%;
-      background-color: var(--bg-void);
+      background: var(--bg-void);
       color: var(--text-primary);
-      font-family: 'Vazirmatn', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      font-family: 'Vazirmatn', system-ui, sans-serif;
       direction: rtl;
       text-align: right;
       overflow-x: hidden;
@@ -59,42 +47,11 @@
       inset: 0;
       z-index: 0;
       pointer-events: none;
-      overflow: hidden;
       background:
-        radial-gradient(circle at 15% 10%, rgba(57, 255, 20, 0.12), transparent 42%),
-        radial-gradient(circle at 86% 22%, rgba(92, 242, 184, 0.10), transparent 46%),
-        radial-gradient(circle at 50% 88%, rgba(57, 255, 20, 0.07), transparent 55%),
-        linear-gradient(180deg, #050706 0%, #070b09 55%, #040605 100%);
-    }
-
-    .ambient-orb {
-      position: absolute;
-      border-radius: 50%;
-      filter: blur(70px);
-      opacity: 0.45;
-      animation: floatOrb 14s ease-in-out infinite alternate;
-    }
-
-    .orb-1 {
-      width: 280px;
-      height: 280px;
-      top: -60px;
-      right: -60px;
-      background: rgba(57, 255, 20, 0.16);
-    }
-
-    .orb-2 {
-      width: 320px;
-      height: 320px;
-      bottom: 80px;
-      left: -90px;
-      background: rgba(92, 242, 184, 0.13);
-      animation-delay: -5s;
-    }
-
-    @keyframes floatOrb {
-      0% { transform: translate(0, 0) scale(1); }
-      100% { transform: translate(-18px, 24px) scale(1.08); }
+        radial-gradient(circle at 18% 12%, rgba(57, 255, 20, 0.20), transparent 44%),
+        radial-gradient(circle at 84% 24%, rgba(92, 242, 184, 0.18), transparent 48%),
+        radial-gradient(circle at 50% 85%, rgba(57, 255, 20, 0.12), transparent 55%),
+        linear-gradient(180deg, #060a08 0%, #09100c 50%, #050806 100%);
     }
 
     .app-shell {
@@ -102,699 +59,194 @@
       z-index: 1;
       max-width: 1120px;
       margin: 0 auto;
-      padding: 16px 14px calc(var(--nav-height) + 34px);
+      padding: 14px 14px calc(var(--nav-height) + 28px);
     }
 
-    .glass {
-      background: var(--glass-bg);
-      backdrop-filter: blur(22px) saturate(150%);
-      -webkit-backdrop-filter: blur(22px) saturate(150%);
+    .glass, .glass-card {
+      background: linear-gradient(145deg, rgba(255,255,255,0.09), rgba(18,30,24,0.32));
+      backdrop-filter: blur(16px) saturate(150%);
+      -webkit-backdrop-filter: blur(16px) saturate(150%);
       border: 1px solid var(--glass-border);
-      border-radius: var(--radius-xl);
       box-shadow:
-        inset 0 1px 0 rgba(255, 255, 255, 0.08),
-        0 14px 36px rgba(0, 0, 0, 0.48);
-      transition: var(--transition-smooth);
+        inset 0 1px 0 rgba(255, 255, 255, 0.16),
+        0 12px 30px rgba(0, 0, 0, 0.35);
     }
 
-    .glass-card {
-      background: var(--glass-bg);
-      backdrop-filter: blur(18px) saturate(140%);
-      -webkit-backdrop-filter: blur(18px) saturate(140%);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: var(--radius-lg);
-      padding: 16px;
-      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 10px 26px rgba(0, 0, 0, 0.36);
-      transition: var(--transition-smooth);
-    }
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-.glass-card:active {
-      transform: scale(0.985);
-    }
+    .glass { border-radius: var(--radius-xl); }
+    .glass-card { border-radius: var(--radius-lg); padding: 15px; }
 
     .top-bar {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
       margin-bottom: 14px;
       padding: 10px 14px;
       border-radius: var(--radius-lg);
     }
 
-    .brand-badge {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      color: var(--mint);
-    }
-
-    .pulse-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--neon-lime);
-      box-shadow: 0 0 10px var(--neon-lime);
-      animation: pulseGlow 2s infinite;
-    }
-
-    .pulse-dot.offline {
-      background: var(--warn-amber);
-      box-shadow: 0 0 10px var(--warn-amber);
-    }
-
-    @keyframes pulseGlow {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.55; transform: scale(0.85); }
-    }
-
-    .status-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .brand-badge { display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 0.9rem; color: var(--mint); }
+    .pulse-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--neon-lime); box-shadow: 0 0 10px var(--neon-lime); }
+    .status-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 
     .pill-status {
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       padding: 5px 10px;
       border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.09);
+      background: rgba(255, 255, 255, 0.07);
+      border: 1px solid rgba(255, 255, 255, 0.14);
       color: var(--text-secondary);
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
     }
 
-    .pill-status.syncing {
-      color: var(--mint);
-      border-color: rgba(92, 242, 184, 0.35);
-    }
+    .welcome-hero { padding: 20px; margin-bottom: 14px; border-color: rgba(57, 255, 20, 0.32); }
+    .welcome-greeting { font-size: 0.98rem; color: var(--text-secondary); margin-bottom: 4px; }
+    .welcome-name { font-size: clamp(1.7rem, 5vw, 2.35rem); font-weight: 900; color: var(--neon-lime); line-height: 1.25; margin-bottom: 6px; }
+    .welcome-slogan { font-size: 1rem; font-weight: 800; color: var(--slogan-red); }
 
-    .pill-status.offline {
-      color: var(--warn-amber);
-      border-color: rgba(255, 184, 48, 0.35);
-      background: var(--warn-amber-soft);
-    }
-
-    .welcome-hero {
-      padding: 22px 20px;
-      margin-bottom: 14px;
-      position: relative;
-      overflow: hidden;
-      border-color: rgba(57, 255, 20, 0.24);
-    }
-
-    .welcome-greeting {
-      font-size: 1rem;
-      color: var(--text-secondary);
-      font-weight: 500;
-      margin-bottom: 4px;
-    }
-
-    .welcome-name {
-      font-size: clamp(1.75rem, 5vw, 2.4rem);
-      font-weight: 900;
-      color: var(--neon-lime);
-      text-shadow: 0 0 22px rgba(57, 255, 20, 0.28);
-      line-height: 1.25;
-      margin-bottom: 8px;
-    }
-
-    .welcome-slogan {
-      font-size: 1rem;
-      font-weight: 800;
-      color: var(--slogan-red);
-    }
-
-    .countdown-card {
-      padding: 18px 20px;
-      margin-bottom: 16px;
-      border-color: rgba(92, 242, 184, 0.24);
-    }
-
-    .countdown-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 14px;
-    }
-
-    .countdown-title {
-      font-size: 1rem;
-      font-weight: 700;
-      color: var(--mint);
-    }
-
-    .countdown-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 10px;
-      margin-bottom: 12px;
-    }
+    .countdown-card { padding: 18px; margin-bottom: 14px; }
+    .countdown-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .countdown-title { font-size: 0.98rem; font-weight: 700; color: var(--mint); }
+    .countdown-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; margin-bottom: 10px; }
 
     .time-box {
-      background: rgba(5, 7, 6, 0.65);
-      border: 1px solid rgba(57, 255, 20, 0.18);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(110, 255, 196, 0.22);
       border-radius: var(--radius-md);
-      padding: 12px 6px;
+      padding: 11px 4px;
       text-align: center;
     }
 
-    .time-num {
-      font-size: clamp(1.35rem, 4vw, 1.95rem);
-      font-weight: 900;
-      color: var(--neon-lime);
-      font-variant-numeric: tabular-nums;
-      line-height: 1.15;
-    }
-
-    .time-label {
-      font-size: 0.76rem;
-      color: var(--text-secondary);
-      margin-top: 4px;
-    }
-
-    .countdown-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-    }
+    .time-num { font-size: clamp(1.3rem, 4vw, 1.85rem); font-weight: 900; color: var(--neon-lime); font-variant-numeric: tabular-nums; }
+    .time-label { font-size: 0.75rem; color: var(--text-secondary); margin-top: 3px; }
+    .countdown-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-size: 0.8rem; color: var(--text-secondary); }
 
     .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      border: none;
-      border-radius: var(--radius-md);
-      padding: 10px 16px;
-      font-family: inherit;
-      font-size: 0.88rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: var(--transition-smooth);
-      min-height: 42px;
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: none; border-radius: var(--radius-md); padding: 10px 15px;
+      font-family: inherit; font-size: 0.86rem; font-weight: 700; cursor: pointer; min-height: 40px;
     }
 
-    .btn:active {
-      transform: scale(0.96);
-    }
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-.btn-primary {
-      background: linear-gradient(135deg, var(--neon-lime), var(--mint));
-      color: #041007;
-      box-shadow: 0 6px 20px rgba(57, 255, 20, 0.25);
-    }
-
-    .btn-glass {
-      background: rgba(255, 255, 255, 0.06);
-      color: var(--text-primary);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .btn-mint {
-      background: var(--mint-soft);
-      color: var(--mint);
-      border: 1px solid rgba(92, 242, 184, 0.3);
-    }
-
-    .btn-warn {
-      background: var(--warn-amber-soft);
-      color: var(--warn-amber);
-      border: 1px solid rgba(255, 184, 48, 0.35);
-    }
-
-    .btn-danger {
-      background: rgba(255, 59, 92, 0.14);
-      color: #ff758d;
-      border: 1px solid rgba(255, 59, 92, 0.32);
-    }
-
-    .btn-sm {
-      padding: 6px 11px;
-      font-size: 0.78rem;
-      min-height: 34px;
-      border-radius: var(--radius-sm);
-    }
+    .btn-primary { background: linear-gradient(135deg, var(--neon-lime), var(--mint)); color: #041007; }
+    .btn-glass { background: rgba(255, 255, 255, 0.08); color: var(--text-primary); border: 1px solid rgba(255, 255, 255, 0.16); }
+    .btn-mint { background: var(--mint-soft); color: var(--mint); border: 1px solid rgba(92, 242, 184, 0.34); }
+    .btn-warn { background: var(--warn-amber-soft); color: var(--warn-amber); border: 1px solid rgba(255, 184, 48, 0.35); }
+    .btn-danger { background: rgba(255, 59, 92, 0.16); color: #ff7b92; border: 1px solid rgba(255, 59, 92, 0.35); }
+    .btn-sm { padding: 6px 11px; font-size: 0.78rem; min-height: 34px; border-radius: var(--radius-sm); }
 
     input, select, textarea {
       width: 100%;
-      background: rgba(5, 8, 7, 0.78);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: rgba(8, 13, 10, 0.72);
+      border: 1px solid rgba(255, 255, 255, 0.16);
       border-radius: var(--radius-md);
-      padding: 11px 13px;
+      padding: 10px 12px;
       color: var(--text-primary);
       font-family: inherit;
       font-size: 0.9rem;
       outline: none;
-      transition: var(--transition-smooth);
     }
 
-    input:focus, select:focus, textarea:focus {
-      border-color: var(--neon-lime);
-      box-shadow: 0 0 0 3px rgba(57, 255, 20, 0.14);
-    }
+    label { display: block; font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 4px; font-weight: 600; }
+    .field-group { margin-bottom: 11px; }
 
-    label {
-      display: block;
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-      margin-bottom: 5px;
-      font-weight: 600;
-    }
-
-    .field-group {
-      margin-bottom: 12px;
-    }
-
-    .grid-2, .grid-3, .grid-4 {
-      display: grid;
-      gap: 12px;
-    }
-
+    .grid-2, .grid-3, .grid-4 { display: grid; gap: 12px; }
     .grid-2 { grid-template-columns: repeat(2, 1fr); }
     .grid-3 { grid-template-columns: repeat(3, 1fr); }
     .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    @media (max-width: 768px) { .grid-2, .grid-3, .grid-4 { grid-template-columns: 1fr; } }
 
-    @media (max-width: 768px) {
-      .grid-2, .grid-3, .grid-4 {
-        grid-template-columns: 1fr;
-      }
-    }
+    .section-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin: 16px 0 10px; }
+    .section-title { font-size: 1.08rem; font-weight: 800; display: flex; align-items: center; gap: 8px; }
+    .section-title::before { content: ''; width: 5px; height: 18px; border-radius: 99px; background: var(--neon-lime); }
 
-    .section-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin: 18px 0 12px;
-    }
+    .subjects-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(265px, 1fr)); gap: 12px; }
+    .subject-card { display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+    .subject-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .subject-name { font-size: 0.98rem; font-weight: 800; cursor: pointer; }
+    .subject-grade { font-size: 0.72rem; color: var(--mint); background: var(--mint-soft); padding: 2px 8px; border-radius: 999px; display: inline-block; margin-top: 3px; }
 
-    .section-title {
-      font-size: 1.12rem;
-      font-weight: 800;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
+    .ring-wrap { position: relative; width: 58px; height: 58px; flex-shrink: 0; }
+    .ring-wrap svg { width: 58px; height: 58px; transform: rotate(-90deg); }
+    .ring-text { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-size: 0.78rem; font-weight: 800; color: var(--neon-lime); }
 
-    .section-title::before {
-      content: '';
-      width: 5px;
-      height: 20px;
-      border-radius: 99px;
-      background: var(--neon-lime);
-    }
-
-    .subjects-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
-      gap: 14px;
-    }
-
-    .subject-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .subject-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .subject-name {
-      font-size: 1.02rem;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
-    .subject-grade {
-      font-size: 0.74rem;
-      color: var(--mint);
-      background: var(--mint-soft);
-      padding: 3px 9px;
-      border-radius: 999px;
-      display: inline-block;
-      margin-top: 3px;
-    }
-
-    .ring-wrap {
-      position: relative;
-      width: 64px;
-      height: 64px;
-      flex-shrink: 0;
-    }
-
-    .ring-wrap svg {
-      width: 64px;
-      height: 64px;
-      transform: rotate(-90deg);
-    }
-
-    .ring-text {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: var(--neon-lime);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .subject-stats-mini {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      background: rgba(5, 8, 7, 0.55);
-      border-radius: var(--radius-md);
-      padding: 9px;
-      text-align: center;
-    }
-
-    .mini-val {
-      font-size: 0.88rem;
-      font-weight: 800;
-      color: var(--text-primary);
-      font-variant-numeric: tabular-nums;
-    }
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-.mini-lbl {
-      font-size: 0.7rem;
-      color: var(--text-secondary);
-    }
-
-    .subject-actions {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
+    .subject-stats-mini { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; background: rgba(255,255,255,0.04); border-radius: var(--radius-md); padding: 8px; text-align: center; }
+    .mini-val { font-size: 0.85rem; font-weight: 800; }
+    .mini-lbl { font-size: 0.68rem; color: var(--text-secondary); }
+    .subject-actions { display: flex; gap: 6px; flex-wrap: wrap; }
 
     .gentle-banner {
-      padding: 13px 16px;
-      border-radius: var(--radius-lg);
-      background: var(--warn-amber-soft);
-      border: 1px solid rgba(255, 184, 48, 0.32);
-      color: #ffe2a8;
-      font-size: 0.86rem;
-      margin-bottom: 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
+      padding: 12px 14px; border-radius: var(--radius-lg);
+      background: var(--warn-amber-soft); border: 1px solid rgba(255, 184, 48, 0.35);
+      color: #ffe5ad; font-size: 0.84rem; margin-bottom: 12px;
     }
+    .gentle-banner.good { background: rgba(57, 255, 20, 0.11); border-color: rgba(57, 255, 20, 0.32); color: var(--mint); }
 
-    .gentle-banner.good {
-      background: rgba(57, 255, 20, 0.09);
-      border-color: rgba(57, 255, 20, 0.28);
-      color: var(--mint);
-    }
+    .view-section { display: none; }
+    .view-section.active { display: block; }
 
-    .view-section {
-      display: none;
-      animation: fadeSlide 0.25s ease;
-    }
+    .sub-tabs { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 6px; margin-bottom: 12px; }
+    .sub-tab { white-space: nowrap; padding: 8px 13px; border-radius: 999px; background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.12); color: var(--text-secondary); font-size: 0.8rem; font-weight: 700; cursor: pointer; }
+    .sub-tab.active { background: var(--neon-lime-soft); border-color: var(--neon-lime); color: var(--neon-lime); }
 
-    .view-section.active {
-      display: block;
-    }
+    .timer-display { font-size: clamp(2.5rem, 10vw, 4.2rem); font-weight: 900; color: var(--neon-lime); text-align: center; margin: 12px 0; }
+    .preset-row { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 12px; }
 
-    @keyframes fadeSlide {
-      from { opacity: 0; transform: translateY(8px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .sub-tabs {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      padding-bottom: 6px;
-      margin-bottom: 14px;
-    }
-
-    .sub-tab {
-      white-space: nowrap;
-      padding: 8px 14px;
-      border-radius: 999px;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      color: var(--text-secondary);
-      font-size: 0.82rem;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .sub-tab.active {
-      background: var(--neon-lime-soft);
-      border-color: var(--neon-lime);
-      color: var(--neon-lime);
-    }
-
-    .timer-display {
-      font-size: clamp(2.6rem, 10vw, 4.4rem);
-      font-weight: 900;
-      color: var(--neon-lime);
-      text-align: center;
-      font-variant-numeric: tabular-nums;
-      text-shadow: 0 0 28px rgba(57, 255, 20, 0.25);
-      margin: 14px 0;
-    }
-
-    .preset-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      justify-content: center;
-      margin-bottom: 14px;
-    }
-
-    .calendar-weekdays, .calendar-days {
-      display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      gap: 6px;
-      text-align: center;
-    }
-
-    .calendar-weekday {
-      font-size: 0.76rem;
-      color: var(--text-secondary);
-      padding: 6px 2px;
-      font-weight: 700;
-    }
-
-    .cal-day {
-      min-height: 62px;
-      border-radius: var(--radius-md);
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      padding: 6px 4px;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
-    }
-
+    .calendar-weekdays, .calendar-days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 5px; text-align: center; }
+    .calendar-weekday { font-size: 0.74rem; color: var(--text-secondary); padding: 5px 2px; font-weight: 700; }
+    .cal-day { min-height: 58px; border-radius: var(--radius-md); background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); padding: 5px 3px; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: space-between; }
     .cal-day.today { border-color: var(--neon-lime); }
-    .cal-day.studied { background: rgba(57, 255, 20, 0.1); border-color: rgba(57, 255, 20, 0.34); }
-    .cal-day.selected { background: rgba(92, 242, 184, 0.22); border-color: var(--mint); }
+    .cal-day.studied { background: rgba(57,255,20,0.12); border-color: rgba(57,255,20,0.35); }
+    .cal-day.selected { background: rgba(92,242,184,0.22); border-color: var(--mint); }
     .cal-day.empty { background: transparent; border-color: transparent; cursor: default; }
+    .cal-num { font-size: 0.86rem; font-weight: 800; }
+    .cal-min { font-size: 0.65rem; color: var(--text-secondary); }
 
-    .cal-num { font-size: 0.88rem; font-weight: 800; }
-    .cal-dots { display: flex; gap: 3px; align-items: center; }
-    .dot-study { width: 6px; height: 6px; border-radius: 50%; background: var(--neon-lime); }
-    .dot-report { width: 6px; height: 6px; border-radius: 50%; background: var(--mint); }
-    .cal-min { font-size: 0.65rem; color: var(--text-secondary); font-variant-numeric: tabular-nums; }
-
-    .chat-box {
-      max-height: 360px;
-      overflow-y: auto;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      padding: 12px;
-      background: rgba(5, 8, 7, 0.65);
-      border-radius: var(--radius-md);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      margin-bottom: 12px;
-    }
-
-    .msg {
-      max-width: 86%;
-      padding: 10px 14px;
-      border-radius: var(--radius-md);
-      font-size: 0.88rem;
-      white-space: pre-wrap;
-    }
-
-    .msg.user {
-      align-self: flex-start;
-      background: var(--neon-lime-soft);
-      border: 1px solid rgba(57, 255, 20, 0.35);
-    }
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-.msg.assistant {
-      align-self: flex-end;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-    }
+    .chat-box { max-height: 340px; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 10px; background: rgba(0,0,0,0.28); border-radius: var(--radius-md); margin-bottom: 10px; }
+    .msg { max-width: 86%; padding: 9px 12px; border-radius: var(--radius-md); font-size: 0.86rem; }
+    .msg.user { align-self: flex-start; background: var(--neon-lime-soft); border: 1px solid rgba(57,255,20,0.35); }
+    .msg.assistant { align-self: flex-end; background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); }
 
     .bottom-nav {
-      position: fixed;
-      bottom: 0;
-      left: 0;
-      right: 0;
-      height: var(--nav-height);
-      z-index: 50;
-      background: rgba(8, 12, 10, 0.88);
-      backdrop-filter: blur(24px) saturate(160%);
-      -webkit-backdrop-filter: blur(24px) saturate(160%);
-      border-top: 1px solid rgba(57, 255, 20, 0.18);
-      display: grid;
-      grid-template-columns: repeat(6, 1fr);
+      position: fixed; bottom: 0; left: 0; right: 0; height: var(--nav-height); z-index: 50;
+      background: rgba(10, 16, 13, 0.86);
+      backdrop-filter: blur(20px) saturate(150%);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      border-top: 1px solid rgba(110, 255, 196, 0.22);
+      display: grid; grid-template-columns: repeat(6, 1fr);
       padding: 4px 4px env(safe-area-inset-bottom, 6px);
     }
 
-    .nav-btn {
-      background: transparent;
-      border: none;
-      color: var(--text-secondary);
-      font-family: inherit;
-      font-size: 0.7rem;
-      font-weight: 700;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 3px;
-      cursor: pointer;
-      border-radius: var(--radius-md);
-    }
+    .nav-btn { background: transparent; border: none; color: var(--text-secondary); font-family: inherit; font-size: 0.7rem; font-weight: 700; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; cursor: pointer; border-radius: var(--radius-md); }
+    .nav-btn.active { color: var(--neon-lime); background: rgba(57,255,20,0.11); }
+    .nav-icon { font-size: 1.15rem; }
 
-    .nav-btn.active {
-      color: var(--neon-lime);
-      background: rgba(57, 255, 20, 0.09);
-    }
-
-    .nav-icon { font-size: 1.15rem; line-height: 1; }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 90;
-      background: rgba(0, 0, 0, 0.74);
-      backdrop-filter: blur(8px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-    }
-
+    .modal-backdrop { position: fixed; inset: 0; z-index: 90; background: rgba(0,0,0,0.72); display: none; align-items: center; justify-content: center; padding: 14px; }
     .modal-backdrop.open { display: flex; }
+    .modal-panel { width: 100%; max-width: 540px; max-height: 86vh; overflow-y: auto; padding: 18px; background: var(--glass-bg-strong); }
 
-    .modal-panel {
-      width: 100%;
-      max-width: 560px;
-      max-height: 88vh;
-      overflow-y: auto;
-      padding: 20px;
-    }
+    .toast-container { position: fixed; top: 14px; left: 50%; transform: translateX(-50%); z-index: 120; width: min(92vw, 400px); pointer-events: none; }
+    .toast { background: var(--glass-bg-strong); border: 1px solid var(--neon-lime); color: var(--text-primary); padding: 10px 14px; border-radius: var(--radius-md); font-size: 0.84rem; font-weight: 700; margin-bottom: 6px; }
 
-    .toast-container {
-      position: fixed;
-      top: 16px;
-      left: 50%;
-      transform: translateX(-50%);
-      z-index: 120;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      width: min(92vw, 420px);
-      pointer-events: none;
-    }
-
-    .toast {
-      background: var(--glass-bg-strong);
-      border: 1px solid var(--neon-lime);
-      color: var(--text-primary);
-      padding: 11px 15px;
-      border-radius: var(--radius-md);
-      font-size: 0.85rem;
-      font-weight: 700;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
-    }
-
-    .list-item {
-      padding: 12px;
-      border-radius: var(--radius-md);
-      background: rgba(5, 8, 7, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-      margin-bottom: 10px;
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .chart-canvas {
-      width: 100%;
-      height: 220px;
-      display: block;
-      background: rgba(5, 8, 7, 0.5);
-      border-radius: var(--radius-md);
-      border: 1px solid rgba(255, 255, 255, 0.07);
-    }
-
-    .muted { color: var(--text-secondary); font-size: 0.82rem; }
-    .tag-pill {
-      display: inline-block;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.72rem;
-      background: rgba(92, 242, 184, 0.12);
-      color: var(--mint);
-      margin-left: 4px;
-    }
+    .list-item { padding: 11px; border-radius: var(--radius-md); background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); margin-bottom: 8px; display: flex; align-items: flex-start; justify-content: space-between; gap: 8px; }
+    .chart-canvas { width: 100%; height: 210px; display: block; background: rgba(0,0,0,0.25); border-radius: var(--radius-md); }
+    .muted { color: var(--text-secondary); font-size: 0.8rem; }
+    .tag-pill { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 0.7rem; background: var(--mint-soft); color: var(--mint); }
   </style>
 </head>
 <body>
-  <div class="ambient-bg">
-    <div class="ambient-orb orb-1"></div>
-    <div class="ambient-orb orb-2"></div>
-  </div>
+  <div class="ambient-bg"></div>
   <div class="toast-container" id="toastContainer"></div>
 
   <div class="app-shell">
     <header class="glass top-bar">
       <div class="brand-badge">
-        <span class="pulse-dot" id="connDot"></span>
+        <span class="pulse-dot"></span>
         <span>مسیر قبولی | Masir Ghabooli</span>
       </div>
       <div class="status-actions">
         <span class="pill-status" id="syncStatusPill">آماده و همگام</span>
-        <button class="btn btn-glass btn-sm" onclick="syncNow(true)">همگام‌سازی</button>
-        <button class="btn btn-glass btn-sm" onclick="openModal('moreToolsModal')">بیشتر (منابع، آزمون، پشتیبان)</button>
+        <button type="button" class="btn btn-glass btn-sm" id="btnSyncTop">همگام‌سازی</button>
+        <button type="button" class="btn btn-glass btn-sm" id="btnMoreTop">بیشتر (منابع، آزمون، پشتیبان)</button>
       </div>
     </header>
 
@@ -805,11 +257,10 @@
         <div class="welcome-slogan">تکرار، تکرار تا پیروزی</div>
       </div>
 
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-<div class="glass countdown-card">
+      <div class="glass countdown-card">
         <div class="countdown-header">
           <div class="countdown-title">شمارش معکوس کنکور (به وقت تهران)</div>
-          <button class="btn btn-mint btn-sm" onclick="openCountdownEditor()">ویرایش تاریخ کنکور</button>
+          <button type="button" class="btn btn-mint btn-sm" id="btnEditCountdown">ویرایش تاریخ کنکور</button>
         </div>
         <div class="countdown-grid">
           <div class="time-box"><div class="time-num" id="cdDays">۰</div><div class="time-label">روز</div></div>
@@ -826,20 +277,19 @@
       <div id="reminderBanner" class="gentle-banner"></div>
 
       <div class="grid-4" style="margin-bottom: 14px;">
-        <div class="glass-card"><div class="muted">مطالعه امروز</div><div style="font-size:1.25rem;font-weight:900;color:var(--neon-lime);" id="kpiTodayStudy">۰ دقیقه</div></div>
-        <div class="glass-card"><div class="muted">تست زده‌شده امروز</div><div style="font-size:1.25rem;font-weight:900;color:var(--mint);" id="kpiTodayTests">۰ تست</div></div>
-        <div class="glass-card"><div class="muted">زنجیره استمرار</div><div style="font-size:1.25rem;font-weight:900;color:var(--neon-lime);" id="kpiStreak">۰ روز</div></div>
-        <div class="glass-card"><div class="muted">رکورد بیشترین روز</div><div style="font-size:1.25rem;font-weight:900;color:var(--mint);" id="kpiBestDay">۰ دقیقه</div></div>
+        <div class="glass-card"><div class="muted">مطالعه امروز</div><div style="font-size:1.2rem;font-weight:900;color:var(--neon-lime);" id="kpiTodayStudy">۰ دقیقه</div></div>
+        <div class="glass-card"><div class="muted">تست زده‌شده امروز</div><div style="font-size:1.2rem;font-weight:900;color:var(--mint);" id="kpiTodayTests">۰ تست</div></div>
+        <div class="glass-card"><div class="muted">زنجیره استمرار</div><div style="font-size:1.2rem;font-weight:900;color:var(--neon-lime);" id="kpiStreak">۰ روز</div></div>
+        <div class="glass-card"><div class="muted">رکورد بیشترین روز</div><div style="font-size:1.2rem;font-weight:900;color:var(--mint);" id="kpiBestDay">۰ دقیقه</div></div>
       </div>
 
       <div class="section-head">
         <h2 class="section-title">داشبورد دروس</h2>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn btn-primary btn-sm" onclick="openSessionModal()">+ ثبت جلسه مطالعه</button>
-          <button class="btn btn-glass btn-sm" onclick="openSubjectModal()">+ افزودن درس</button>
+          <button type="button" class="btn btn-primary btn-sm" id="btnOpenSession">+ ثبت جلسه مطالعه</button>
+          <button type="button" class="btn btn-glass btn-sm" id="btnOpenAddSubject">+ افزودن درس</button>
         </div>
       </div>
-
       <div id="subjectsGrid" class="subjects-grid"></div>
     </section>
 
@@ -847,29 +297,27 @@
       <div class="section-head"><h2 class="section-title">تایمر مطالعه و پومودورو</h2></div>
       <div class="glass-card">
         <div class="sub-tabs">
-          <button class="sub-tab active" id="modeCountdownBtn" onclick="setTimerMode('countdown')">تایمر شمارش معکوس</button>
-          <button class="sub-tab" id="modeStopwatchBtn" onclick="setTimerMode('stopwatch')">کرنومتر</button>
+          <button type="button" class="sub-tab active" id="modeCountdownBtn">تایمر شمارش معکوس</button>
+          <button type="button" class="sub-tab" id="modeStopwatchBtn">کرنومتر</button>
         </div>
         <div class="preset-row">
-          <button class="btn btn-glass btn-sm" onclick="applyPreset(25, 'study')">۲۵ دقیقه مطالعه</button>
-          <button class="btn btn-glass btn-sm" onclick="applyPreset(5, 'break')">۵ دقیقه استراحت</button>
-          <button class="btn btn-glass btn-sm" onclick="applyPreset(50, 'study')">۵۰ دقیقه مطالعه</button>
-          <button class="btn btn-glass btn-sm" onclick="applyPreset(10, 'break')">۱۰ دقیقه استراحت</button>
+          <button type="button" class="btn btn-glass btn-sm" data-preset="25,study">۲۵ دقیقه مطالعه</button>
+          <button type="button" class="btn btn-glass btn-sm" data-preset="5,break">۵ دقیقه استراحت</button>
+          <button type="button" class="btn btn-glass btn-sm" data-preset="50,study">۵۰ دقیقه مطالعه</button>
+          <button type="button" class="btn btn-glass btn-sm" data-preset="10,break">۱۰ دقیقه استراحت</button>
         </div>
         <div class="grid-2">
-          <div class="field-group"><label>انتخاب درس قبل از شروع</label><select id="timerSubjectSelect"></select></div>
-          <div class="field-group"><label>مدت دلخواه (دقیقه)</label><input type="number" id="timerCustomMinutes" min="1" max="360" value="25" onchange="setCustomTimerMinutes(this.value)" /></div>
+          <div class="field-group"><label>انتخاب درس</label><select id="timerSubjectSelect"></select></div>
+          <div class="field-group"><label>مدت دلخواه (دقیقه)</label><input type="number" id="timerCustomMinutes" min="1" max="360" value="25" /></div>
         </div>
         <div class="timer-display" id="timerClock">25:00</div>
-        <div style="text-align:center;margin-bottom:14px;" class="muted" id="timerPhaseLabel">حالت مطالعه • آماده شروع</div>
+        <div style="text-align:center;margin-bottom:12px;" class="muted" id="timerPhaseLabel">حالت مطالعه • آماده</div>
         <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-<button class="btn btn-primary" onclick="startTimer()">شروع</button>
-          <button class="btn btn-warn" onclick="pauseTimer()">توقف</button>
-          <button class="btn btn-mint" onclick="resumeTimer()">ادامه</button>
-          <button class="btn btn-glass" onclick="resetTimer()">بازنشانی</button>
-          <button class="btn btn-glass" onclick="finishAndLogTimer()">ثبت جلسه فعلی</button>
+          <button type="button" class="btn btn-primary" id="btnTimerStart">شروع</button>
+          <button type="button" class="btn btn-warn" id="btnTimerPause">توقف</button>
+          <button type="button" class="btn btn-mint" id="btnTimerResume">ادامه</button>
+          <button type="button" class="btn btn-glass" id="btnTimerReset">بازنشانی</button>
+          <button type="button" class="btn btn-glass" id="btnTimerLog">ثبت جلسه فعلی</button>
         </div>
       </div>
       <div class="section-head"><h3 class="section-title">جلسات ثبت‌شده اخیر</h3></div>
@@ -880,14 +328,14 @@
       <div class="section-head">
         <h2 class="section-title">تقویم شمسی و گزارش روزانه</h2>
         <div style="display:flex;gap:8px;">
-          <button class="btn btn-glass btn-sm" onclick="shiftJalaliMonth(-1)">ماه قبل</button>
-          <button class="btn btn-glass btn-sm" onclick="goJalaliToday()">امروز</button>
-          <button class="btn btn-glass btn-sm" onclick="shiftJalaliMonth(1)">ماه بعد</button>
+          <button type="button" class="btn btn-glass btn-sm" id="btnPrevMonth">ماه قبل</button>
+          <button type="button" class="btn btn-glass btn-sm" id="btnTodayMonth">امروز</button>
+          <button type="button" class="btn btn-glass btn-sm" id="btnNextMonth">ماه بعد</button>
         </div>
       </div>
-      <div class="glass-card" style="margin-bottom:14px;">
-        <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;">
-          <strong id="jalaliMonthTitle" style="font-size:1rem;color:var(--neon-lime);"></strong>
+      <div class="glass-card" style="margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;margin-bottom:8px;">
+          <strong id="jalaliMonthTitle" style="color:var(--neon-lime);"></strong>
           <span class="muted">سبز: مطالعه • نعنایی: گزارش</span>
         </div>
         <div class="calendar-weekdays">
@@ -896,61 +344,52 @@
         </div>
         <div class="calendar-days" id="jalaliCalendarGrid"></div>
       </div>
-
       <div class="glass-card">
-        <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
           <h3 style="font-size:1rem;color:var(--mint);" id="selectedDayTitle">گزارش روز</h3>
           <div style="display:flex;gap:8px;">
-            <button class="btn btn-primary btn-sm" onclick="saveDailyReport()">ذخیره گزارش روز</button>
-            <button class="btn btn-danger btn-sm" onclick="deleteDailyReport()">حذف گزارش</button>
+            <button type="button" class="btn btn-primary btn-sm" id="btnSaveReport">ذخیره گزارش</button>
+            <button type="button" class="btn btn-danger btn-sm" id="btnDeleteReport">حذف</button>
           </div>
         </div>
         <div class="grid-3">
           <div class="field-group"><label>زمان مطالعه (دقیقه)</label><input type="number" id="repStudyMin" min="0" /></div>
           <div class="field-group"><label>تعداد تست</label><input type="number" id="repTestCount" min="0" /></div>
-          <div class="field-group"><label>درس‌های خوانده‌شده</label><input type="text" id="repSubjects" /></div>
+          <div class="field-group"><label>درس‌ها</label><input type="text" id="repSubjects" /></div>
         </div>
-        <div class="field-group"><label>گزارش متنی</label><textarea id="repText" rows="3"></textarea></div>
+        <div class="field-group"><label>گزارش متنی</label><textarea id="repText" rows="2"></textarea></div>
         <div class="field-group"><label>یادداشت روزانه</label><textarea id="repNote" rows="2"></textarea></div>
-        <div class="grid-2">
-          <div class="field-group"><label>پیوست عکس</label><input type="file" accept="image/*" onchange="handleFileAttachment(event, 'photo')" /><div id="repPhotoPreview" style="margin-top:8px;"></div></div>
-          <div class="field-group"><label>پیوست فایل صوتی / ویس</label><input type="file" accept="audio/*" onchange="handleFileAttachment(event, 'audio')" /><div id="repAudioPreview" style="margin-top:8px;"></div></div>
-        </div>
       </div>
     </section>
 
     <section id="view-planner" class="view-section">
       <div class="sub-tabs">
-        <button class="sub-tab active" id="tabPlanner" onclick="switchPlannerTab('planner')">برنامه‌ریز روزانه و هفتگی</button>
-        <button class="sub-tab" id="tabMistakes" onclick="switchPlannerTab('mistakes')">دفتر اشتباهات تستی</button>
+        <button type="button" class="sub-tab active" id="tabPlanner">برنامه‌ریز روزانه و هفتگی</button>
+        <button type="button" class="sub-tab" id="tabMistakes">دفتر اشتباهات تستی</button>
       </div>
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-<div id="plannerSubView">
-        <div class="glass-card" style="margin-bottom:14px;">
-          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-            <h3 style="font-size:1rem;color:var(--neon-lime);">افزودن فعالیت به برنامه</h3>
+      <div id="plannerSubView">
+        <div class="glass-card" style="margin-bottom:12px;">
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+            <h3 style="font-size:1rem;color:var(--neon-lime);">افزودن فعالیت</h3>
             <span class="tag-pill" id="dailyPlanProgressLabel">درصد تکمیل: ۰٪</span>
           </div>
           <div class="grid-3">
             <div class="field-group"><label>درس</label><select id="taskSubject"></select></div>
-            <div class="field-group"><label>فصل یا مبحث</label><input type="text" id="taskTopic" /></div>
+            <div class="field-group"><label>مبحث</label><input type="text" id="taskTopic" /></div>
             <div class="field-group"><label>روز هفته</label><select id="taskDayOfWeek"><option value="0">شنبه</option><option value="1">یک‌شنبه</option><option value="2">دوشنبه</option><option value="3">سه‌شنبه</option><option value="4">چهارشنبه</option><option value="5">پنج‌شنبه</option><option value="6">جمعه</option></select></div>
           </div>
-          <div class="grid-4">
+          <div class="grid-3">
             <div class="field-group"><label>ساعت شروع</label><input type="time" id="taskStart" value="08:00" /></div>
-            <div class="field-group"><label>ساعت پایان</label><input type="time" id="taskEnd" value="09:30" /></div>
-            <div class="field-group"><label>مدت مطالعه (دقیقه)</label><input type="number" id="taskDuration" value="90" min="5" /></div>
+            <div class="field-group"><label>مدت (دقیقه)</label><input type="number" id="taskDuration" value="90" min="5" /></div>
             <div class="field-group"><label>هدف تست</label><input type="number" id="taskTests" value="30" min="0" /></div>
           </div>
-          <button class="btn btn-primary" onclick="addStudyTask()">+ افزودن به برنامه</button>
+          <button type="button" class="btn btn-primary" id="btnAddTask">+ افزودن به برنامه</button>
         </div>
-
         <div class="glass-card">
-          <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:10px;">
-            <h3 style="font-size:1rem;color:var(--mint);">برنامه هفتگی و روزانه</h3>
-            <select id="filterPlanDay" style="max-width:190px;" onchange="renderTasks()">
-              <option value="all">نمایش کل هفته</option><option value="0">شنبه</option><option value="1">یک‌شنبه</option><option value="2">دوشنبه</option><option value="3">سه‌شنبه</option><option value="4">چهارشنبه</option><option value="5">پنج‌شنبه</option><option value="6">جمعه</option>
+          <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px;">
+            <h3 style="font-size:1rem;color:var(--mint);">برنامه ثبت‌شده</h3>
+            <select id="filterPlanDay" style="max-width:170px;">
+              <option value="all">کل هفته</option><option value="0">شنبه</option><option value="1">یک‌شنبه</option><option value="2">دوشنبه</option><option value="3">سه‌شنبه</option><option value="4">چهارشنبه</option><option value="5">پنج‌شنبه</option><option value="6">جمعه</option>
             </select>
           </div>
           <div id="tasksList"></div>
@@ -958,112 +397,86 @@
       </div>
 
       <div id="mistakesSubView" style="display:none;">
-        <div class="glass-card" style="margin-bottom:14px;">
-          <h3 style="font-size:1rem;color:var(--neon-lime);margin-bottom:10px;">ثبت اشتباه تستی جدید</h3>
-          <div class="grid-3">
+        <div class="glass-card" style="margin-bottom:12px;">
+          <h3 style="font-size:1rem;color:var(--neon-lime);margin-bottom:8px;">ثبت اشتباه تستی</h3>
+          <div class="grid-2">
             <div class="field-group"><label>درس</label><select id="mistakeSubject"></select></div>
             <div class="field-group"><label>مبحث</label><input type="text" id="mistakeTopic" /></div>
-            <div class="field-group"><label>وضعیت مرور</label><select id="mistakeStatus"><option value="نیاز به مرور">نیاز به مرور</option><option value="مرور اول انجام شد">مرور اول انجام شد</option><option value="تسلط کامل">تسلط کامل</option></select></div>
           </div>
           <div class="field-group"><label>صورت سؤال یا توضیح اشتباه</label><textarea id="mistakeQuestion" rows="2"></textarea></div>
           <div class="grid-2">
             <div class="field-group"><label>علت اشتباه</label><input type="text" id="mistakeCause" /></div>
-            <div class="field-group"><label>پاسخ صحیح یا نکته آموزشی</label><input type="text" id="mistakeSolution" /></div>
+            <div class="field-group"><label>پاسخ صحیح / نکته</label><input type="text" id="mistakeSolution" /></div>
           </div>
-          <button class="btn btn-primary" onclick="addMistake()">+ ثبت در دفتر اشتباهات</button>
+          <button type="button" class="btn btn-primary" id="btnAddMistake">+ ثبت اشتباه</button>
         </div>
-
-        <div class="glass-card">
-          <div class="grid-3" style="margin-bottom:12px;">
-            <input type="text" id="mistakeSearch" placeholder="جست‌وجو..." oninput="renderMistakes()" />
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-<select id="mistakeFilterSubject" onchange="renderMistakes()"><option value="all">همه درس‌ها</option></select>
-            <select id="mistakeFilterReview" onchange="renderMistakes()"><option value="all">همه وضعیت‌ها</option><option value="reviewOnly">مرور مجدد</option></select>
-          </div>
-          <div id="mistakesList"></div>
-        </div>
+        <div class="glass-card"><div id="mistakesList"></div></div>
       </div>
     </section>
 
     <section id="view-stats" class="view-section">
-      <div class="section-head">
-        <h2 class="section-title">آمار و گزارش‌های تحلیلی</h2>
-        <select id="statsRangeSelect" style="max-width:190px;" onchange="renderStats()">
-          <option value="all">کل بازه زمانی</option><option value="7">۷ روز اخیر</option><option value="30">۳۰ روز اخیر</option>
-        </select>
+      <div class="section-head"><h2 class="section-title">آمار و گزارش‌های تحلیلی</h2></div>
+      <div class="grid-4" style="margin-bottom:12px;" id="statsKpiGrid"></div>
+      <div class="glass-card" style="margin-bottom:12px;">
+        <h3 style="font-size:0.95rem;color:var(--neon-lime);margin-bottom:6px;">عملکرد ۷ روز اخیر (دقیقه)</h3>
+        <canvas id="barChartCanvas" class="chart-canvas" width="480" height="210"></canvas>
       </div>
-      <div class="grid-4" style="margin-bottom:14px;" id="statsKpiGrid"></div>
-      <div class="grid-2" style="margin-bottom:14px;">
-        <div class="glass-card"><h3 style="font-size:0.96rem;color:var(--neon-lime);margin-bottom:8px;">عملکرد ۷ روز اخیر (دقیقه)</h3><canvas id="barChartCanvas" class="chart-canvas" width="480" height="220"></canvas></div>
-        <div class="glass-card"><h3 style="font-size:0.96rem;color:var(--mint);margin-bottom:8px;">توزیع تست‌ها</h3><canvas id="pieChartCanvas" class="chart-canvas" width="480" height="220"></canvas></div>
+      <div class="glass-card">
+        <h3 style="font-size:0.95rem;color:var(--mint);margin-bottom:6px;">مقایسه درس‌ها (دقیقه)</h3>
+        <canvas id="lineChartCanvas" class="chart-canvas" width="800" height="210"></canvas>
       </div>
-      <div class="glass-card"><h3 style="font-size:0.96rem;color:var(--neon-lime);margin-bottom:8px;">مقایسه درس‌ها (دقیقه)</h3><canvas id="lineChartCanvas" class="chart-canvas" width="900" height="220"></canvas></div>
     </section>
 
     <section id="view-assistant" class="view-section">
       <div class="section-head"><h2 class="section-title">دستیار هوشمند مسیر قبولی</h2></div>
       <div class="glass-card">
-        <div class="gentle-banner" style="margin-bottom:12px;">
-          کلید OpenAI API فقط باید در سمت سرور (/api/assistant) نگهداری شود و در کلاینت قرار نگیرد. اگر سرور تنظیم نشده باشد، وضعیت به‌صورت شفاف نمایش داده می‌شود.
+        <div class="gentle-banner" style="margin-bottom:10px;">
+          کلید API در سمت سرور (/api/assistant) نگهداری می‌شود. در صورت عدم تنظیم سرور، وضعیت به‌صورت شفاف نمایش داده می‌شود.
         </div>
         <div class="chat-box" id="chatBox">
-          <div class="msg assistant">سلام آقای دکتر کریمیان! من دستیار هوشمند مسیر قبولی هستم.</div>
+          <div class="msg assistant">سلام آقای دکتر کریمیان! چطور می‌توانم در مسیر کنکور کمکتان کنم؟</div>
         </div>
         <div style="display:flex;gap:8px;">
-          <input type="text" id="aiPromptInput" placeholder="سؤال یا درخواست خود را بنویسید..." onkeydown="if(event.key==='Enter') sendAiMessage()" />
-          <button class="btn btn-primary" onclick="sendAiMessage()">ارسال</button>
+          <input type="text" id="aiPromptInput" placeholder="سؤال خود را بنویسید..." />
+          <button type="button" class="btn btn-primary" id="btnSendAi">ارسال</button>
         </div>
       </div>
     </section>
   </div>
 
   <nav class="bottom-nav">
-    <button class="nav-btn active" data-view="home" onclick="switchView('home')"><span class="nav-icon">🏠</span><span>خانه</span></button>
-    <button class="nav-btn" data-view="timer" onclick="switchView('timer')"><span class="nav-icon">⏱️</span><span>تایمر</span></button>
-    <button class="nav-btn" data-view="calendar" onclick="switchView('calendar')"><span class="nav-icon">📅</span><span>تقویم</span></button>
-    <button class="nav-btn" data-view="planner" onclick="switchView('planner')"><span class="nav-icon">📋</span><span>برنامه</span></button>
-    <button class="nav-btn" data-view="stats" onclick="switchView('stats')"><span class="nav-icon">📊</span><span>آمار</span></button>
-    <button class="nav-btn" data-view="assistant" onclick="switchView('assistant')"><span class="nav-icon">🤖</span><span>دستیار</span></button>
+    <button type="button" class="nav-btn active" data-view="home"><span class="nav-icon">🏠</span><span>خانه</span></button>
+    <button type="button" class="nav-btn" data-view="timer"><span class="nav-icon">⏱️</span><span>تایمر</span></button>
+    <button type="button" class="nav-btn" data-view="calendar"><span class="nav-icon">📅</span><span>تقویم</span></button>
+    <button type="button" class="nav-btn" data-view="planner"><span class="nav-icon">📋</span><span>برنامه</span></button>
+    <button type="button" class="nav-btn" data-view="stats"><span class="nav-icon">📊</span><span>آمار</span></button>
+    <button type="button" class="nav-btn" data-view="assistant"><span class="nav-icon">🤖</span><span>دستیار</span></button>
   </nav>
 
   <!-- Modals -->
   <div class="modal-backdrop" id="moreToolsModal">
     <div class="glass modal-panel">
-      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
         <h3 style="color:var(--neon-lime);">Supabase، پشتیبان JSON، آزمون و منابع</h3>
-        <button class="btn btn-glass btn-sm" onclick="closeModal('moreToolsModal')">بستن</button>
+        <button type="button" class="btn btn-glass btn-sm" data-close="moreToolsModal">بستن</button>
       </div>
-      <div class="sub-tabs">
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-<button class="sub-tab active" id="mTabBackup" onclick="switchMoreTab('backup')">پشتیبان و Supabase</button>
-        <button class="sub-tab" id="mTabExams" onclick="switchMoreTab('exams')">آزمون‌ها</button>
-        <button class="sub-tab" id="mTabResources" onclick="switchMoreTab('resources')">منابع</button>
+      <div class="field-group"><label>Supabase Project URL</label><input type="text" id="sbUrlInput" /></div>
+      <div class="field-group"><label>Supabase Anon Key</label><input type="text" id="sbAnonInput" /></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px;">
+        <button type="button" class="btn btn-primary btn-sm" id="btnSaveSb">ذخیره و همگام‌سازی</button>
+        <button type="button" class="btn btn-mint btn-sm" id="btnExportJson">دانلود JSON</button>
+        <button type="button" class="btn btn-glass btn-sm" id="btnImportJsonTrigger">بازیابی JSON</button>
+        <input type="file" id="importJsonInput" accept="application/json" style="display:none;" />
       </div>
-      <div id="moreBackupSection">
-        <div class="gentle-banner" style="margin-bottom:12px;">دسترسی بدون ورود است؛ هر فردی که به لینک دسترسی داشته باشد داده‌های مشترک را می‌بیند. از کلید service_role در کلاینت استفاده نکنید.</div>
-        <div class="field-group"><label>Supabase Project URL</label><input type="text" id="sbUrlInput" /></div>
-        <div class="field-group"><label>Supabase Anon Key</label><input type="text" id="sbAnonInput" /></div>
-        <button class="btn btn-primary btn-sm" style="margin-bottom:14px;" onclick="saveSupabaseConfig()">ذخیره و همگام‌سازی</button>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn btn-mint btn-sm" onclick="exportJsonBackup()">دانلود پشتیبان JSON</button>
-          <button class="btn btn-glass btn-sm" onclick="document.getElementById('importJsonInput').click()">بازیابی JSON</button>
-          <input type="file" id="importJsonInput" accept="application/json" style="display:none;" onchange="importJsonBackup(event)" />
-        </div>
+      <hr style="border-color:rgba(255,255,255,0.1);margin:12px 0;" />
+      <h4 style="color:var(--mint);margin-bottom:8px;">ثبت سریع آزمون آزمایشی</h4>
+      <div class="grid-3">
+        <div class="field-group"><label>نام آزمون</label><input type="text" id="examName" /></div>
+        <div class="field-group"><label>تاریخ</label><input type="text" id="examDate" /></div>
+        <div class="field-group"><label>تراز</label><input type="number" id="examTaraz" /></div>
       </div>
-      <div id="moreExamsSection" style="display:none;">
-        <div class="grid-2"><div class="field-group"><label>نام آزمون</label><input type="text" id="examName" /></div><div class="field-group"><label>تاریخ</label><input type="text" id="examDate" /></div></div>
-        <div class="grid-4"><div class="field-group"><label>تعداد سؤال</label><input type="number" id="examTotalQ" value="100" /></div><div class="field-group"><label>صحیح</label><input type="number" id="examCorrect" value="65" /></div><div class="field-group"><label>غلط</label><input type="number" id="examWrong" value="15" /></div><div class="field-group"><label>تراز</label><input type="number" id="examTaraz" /></div></div>
-        <button class="btn btn-primary btn-sm" style="margin-bottom:10px;" onclick="addExamRecord()">+ ثبت آزمون</button>
-        <div id="examsList"></div>
-      </div>
-      <div id="moreResourcesSection" style="display:none;">
-        <div class="grid-3"><div class="field-group"><label>نام کتاب</label><input type="text" id="resTitle" /></div><div class="field-group"><label>ناشر</label><input type="text" id="resPublisher" /></div><div class="field-group"><label>درس</label><select id="resSubject"></select></div></div>
-        <div class="grid-2"><div class="field-group"><label>نوع</label><select id="resType"><option value="تست">تست</option><option value="درس‌نامه و تست">درس‌نامه و تست</option></select></div><div class="field-group"><label>وضعیت</label><select id="resStatus"><option value="شروع‌نشده">شروع‌نشده</option><option value="در حال مطالعه">در حال مطالعه</option><option value="تمام‌شده">تمام‌شده</option></select></div></div>
-        <button class="btn btn-primary btn-sm" style="margin-bottom:10px;" onclick="addResource()">+ افزودن منبع</button>
-        <div id="resourcesList"></div>
-      </div>
+      <button type="button" class="btn btn-mint btn-sm" id="btnAddExam">+ ثبت آزمون</button>
+      <div id="examsList" style="margin-top:10px;"></div>
     </div>
   </div>
 
@@ -1071,16 +484,19 @@
     <div class="glass modal-panel">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
         <h3 style="color:var(--neon-lime);">ثبت جلسه مطالعه</h3>
-        <button class="btn btn-glass btn-sm" onclick="closeModal('sessionModal')">بستن</button>
+        <button type="button" class="btn btn-glass btn-sm" data-close="sessionModal">بستن</button>
       </div>
-      <form onsubmit="submitStudySession(event)">
-        <div class="grid-2"><div class="field-group"><label>درس</label><select id="sessSubject" required></select></div><div class="field-group"><label>پایه</label><select id="sessGrade"><option value="دهم">دهم</option><option value="یازدهم">یازدهم</option><option value="دوازدهم" selected>دوازدهم</option></select></div></div>
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-<div class="grid-2"><div class="field-group"><label>مبحث</label><input type="text" id="sessTopic" /></div><div class="field-group"><label>مدت (دقیقه)</label><input type="number" id="sessDuration" min="1" required /></div></div>
-        <div class="grid-4"><div class="field-group"><label>کل تست</label><input type="number" id="sessTotalTests" min="0" value="0" /></div><div class="field-group"><label>صحیح</label><input type="number" id="sessCorrect" min="0" value="0" /></div><div class="field-group"><label>غلط</label><input type="number" id="sessWrong" min="0" value="0" /></div><div class="field-group"><label>نزده</label><input type="number" id="sessUnanswered" min="0" value="0" /></div></div>
-        <div class="grid-2"><div class="field-group"><label>تاریخ</label><input type="date" id="sessDate" required /></div><div class="field-group"><label>ساعت</label><input type="time" id="sessTime" required /></div></div>
-        <div class="field-group"><label>توضیحات</label><input type="text" id="sessNotes" /></div>
+      <form id="sessionForm">
+        <div class="grid-2">
+          <div class="field-group"><label>درس</label><select id="sessSubject"></select></div>
+          <div class="field-group"><label>مدت مطالعه (دقیقه)</label><input type="number" id="sessDuration" min="1" value="60" required /></div>
+        </div>
+        <div class="grid-3">
+          <div class="field-group"><label>تعداد تست</label><input type="number" id="sessTotalTests" min="0" value="0" /></div>
+          <div class="field-group"><label>صحیح</label><input type="number" id="sessCorrect" min="0" value="0" /></div>
+          <div class="field-group"><label>غلط</label><input type="number" id="sessWrong" min="0" value="0" /></div>
+        </div>
+        <div class="field-group"><label>مبحث</label><input type="text" id="sessTopic" /></div>
         <button type="submit" class="btn btn-primary" style="width:100%;">ذخیره جلسه</button>
       </form>
     </div>
@@ -1090,18 +506,20 @@
     <div class="glass modal-panel">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
         <h3 style="color:var(--neon-lime);" id="subjectModalTitle">مدیریت درس</h3>
-        <button class="btn btn-glass btn-sm" onclick="closeModal('subjectModal')">بستن</button>
+        <button type="button" class="btn btn-glass btn-sm" data-close="subjectModal">بستن</button>
       </div>
-      <form onsubmit="saveSubjectForm(event)">
+      <form id="subjectForm">
         <input type="hidden" id="editSubjectId" />
-        <div class="grid-2"><div class="field-group"><label>نام درس</label><input type="text" id="subNameInput" required /></div><div class="field-group"><label>پایه</label><input type="text" id="subGradeInput" value="دهم، یازدهم و دوازدهم" /></div></div>
-        <div class="grid-2"><div class="field-group"><label>هدف مطالعه (دقیقه)</label><input type="number" id="subTargetMinInput" min="10" value="1200" required /></div><div class="field-group"><label>هدف تست</label><input type="number" id="subTargetTestInput" min="0" value="500" required /></div></div>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <div class="field-group"><label>نام درس</label><input type="text" id="subNameInput" required /></div>
+        <div class="grid-2">
+          <div class="field-group"><label>هدف مطالعه (دقیقه)</label><input type="number" id="subTargetMinInput" min="10" value="1200" required /></div>
+          <div class="field-group"><label>هدف تست</label><input type="number" id="subTargetTestInput" min="0" value="500" required /></div>
+        </div>
+        <div style="display:flex;gap:8px;">
           <button type="submit" class="btn btn-primary">ذخیره درس</button>
-          <button type="button" class="btn btn-danger" id="btnDeleteSubject" onclick="deleteCurrentSubject()" style="display:none;">حذف درس</button>
+          <button type="button" class="btn btn-danger" id="btnDeleteSubject" style="display:none;">حذف درس</button>
         </div>
       </form>
-      <div id="subjectDetailBox" style="margin-top:16px;display:none;"></div>
     </div>
   </div>
 
@@ -1109,546 +527,545 @@
     <div class="glass modal-panel">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;">
         <h3 style="color:var(--neon-lime);">ویرایش تاریخ کنکور</h3>
-        <button class="btn btn-glass btn-sm" onclick="closeModal('countdownModal')">بستن</button>
+        <button type="button" class="btn btn-glass btn-sm" data-close="countdownModal">بستن</button>
       </div>
       <div class="field-group"><label>تاریخ و ساعت هدف</label><input type="datetime-local" id="cdIsoInput" /></div>
       <div class="field-group"><label>عنوان نمایشی</label><input type="text" id="cdLabelInput" /></div>
-      <button class="btn btn-primary" onclick="saveCountdownTarget()">ذخیره</button>
+      <button type="button" class="btn btn-primary" id="btnSaveCountdown">ذخیره تاریخ</button>
     </div>
   </div>
 
   <script>
-    const STORAGE_KEY = 'masir_ghabooli_state_v1';
-    const QUEUE_KEY = 'masir_ghabooli_offline_queue_v1';
-    const CONFIG_KEY = 'masir_ghabooli_sb_config_v1';
+    (function () {
+      const STORAGE_KEY = 'masir_ghabooli_state_v1';
+      const CONFIG_KEY = 'masir_ghabooli_sb_config_v1';
+      const DEFAULT_SUBJECTS = [
+        { id: 'sub-dini', name: 'دینی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1200, targetTests: 600 },
+        { id: 'sub-farsi', name: 'فارسی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1400, targetTests: 700 },
+        { id: 'sub-physics', name: 'فیزیک دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1800, targetTests: 1000 },
+        { id: 'sub-chem', name: 'شیمی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1800, targetTests: 1000 },
+        { id: 'sub-bio', name: 'زیست دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 2200, targetTests: 1500 },
+        { id: 'sub-math', name: 'ریاضی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 2000, targetTests: 1200 },
+        { id: 'sub-arabic', name: 'عربی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1200, targetTests: 600 },
+        { id: 'sub-english', name: 'زبان دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1000, targetTests: 500 },
+        { id: 'sub-health', name: 'سلامت و بهداشت', grade: 'دوازدهم', targetMinutes: 600, targetTests: 300 }
+      ];
 
-    const DEFAULT_SUBJECTS = [
-      { id: 'sub-dini', name: 'دینی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1200, targetTests: 600 },
-      { id: 'sub-farsi', name: 'فارسی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1400, targetTests: 700 },
-      { id: 'sub-physics', name: 'فیزیک دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1800, targetTests: 1000 },
+      function initState() {
+        return {
+          countdown: { targetIso: '2027-07-03T08:00:00+03:30', label: '۱۲ تیر ۱۴۰۶ (۳ ژوئیه ۲۰۲۷)' },
+          subjects: JSON.parse(JSON.stringify(DEFAULT_SUBJECTS)),
+          sessions: [], dailyLogs: {}, tasks: [], mistakes: [], exams: [],
+          reminders: { dailyTargetMinutes: 360 },
+          timer: { mode: 'countdown', phase: 'study', durationSec: 25 * 60, elapsedBeforeRunSec: 0, running: false, startedAtMs: null, subjectId: 'sub-bio' },
+          updatedAt: new Date().toISOString()
+        };
+      }
 
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-{ id: 'sub-chem', name: 'شیمی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1800, targetTests: 1000 },
-      { id: 'sub-bio', name: 'زیست دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 2200, targetTests: 1500 },
-      { id: 'sub-math', name: 'ریاضی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 2000, targetTests: 1200 },
-      { id: 'sub-arabic', name: 'عربی دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1200, targetTests: 600 },
-      { id: 'sub-english', name: 'زبان دهم، یازدهم و دوازدهم', grade: 'دهم، یازدهم و دوازدهم', targetMinutes: 1000, targetTests: 500 },
-      { id: 'sub-health', name: 'سلامت و بهداشت', grade: 'دوازدهم', targetMinutes: 600, targetTests: 300 }
-    ];
-
-    function createInitialState() {
-      return {
-        countdown: { targetIso: '2027-07-03T08:00:00+03:30', label: '۱۲ تیر ۱۴۰۶ (۳ ژوئیه ۲۰۲۷)' },
-        subjects: JSON.parse(JSON.stringify(DEFAULT_SUBJECTS)),
-        sessions: [], dailyLogs: {}, tasks: [], mistakes: [], exams: [], resources: [],
-        reminders: { dailyTargetMinutes: 360 },
-        timer: { mode: 'countdown', phase: 'study', durationSec: 25 * 60, elapsedBeforeRunSec: 0, running: false, startedAtMs: null, subjectId: 'sub-bio' },
-        updatedAt: new Date().toISOString()
-      };
-    }
-
-    let state = loadLocalState();
-    let offlineQueue = JSON.parse(localStorage.getItem(QUEUE_KEY) || '[]');
-    let sbConfig = JSON.parse(localStorage.getItem(CONFIG_KEY) || '{"url":"","anonKey":"","aiEndpoint":"/api/assistant"}');
-    let currentJalaliView = getCurrentTehranJalali();
-    let selectedLogDate = getTehranDateStr();
-
-    function loadLocalState() {
+      let state = initState();
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (!raw) return createInitialState();
-        return { ...createInitialState(), ...JSON.parse(raw) };
-      } catch (e) { return createInitialState(); }
-    }
+        if (raw) state = { ...initState(), ...JSON.parse(raw) };
+      } catch (e) {}
 
-    function persistState() {
-      state.updatedAt = new Date().toISOString();
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
-      offlineQueue.push({ id: Date.now(), updatedAt: state.updatedAt });
-      localStorage.setItem(QUEUE_KEY, JSON.stringify(offlineQueue));
-      syncNow(false);
-      renderAll();
-    }
+      let sbConfig = { url: '', anonKey: '' };
+      try {
+        const cfg = localStorage.getItem(CONFIG_KEY);
+        if (cfg) sbConfig = { ...sbConfig, ...JSON.parse(cfg) };
+      } catch (e) {}
 
-    function getTehranNowParts() {
-      const fmt = new Intl.DateTimeFormat('en-CA', {
-        timeZone: 'Asia/Tehran', year: 'numeric', month: '2-digit', day: '2-digit',
-        hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
-      });
-      return Object.fromEntries(fmt.formatToParts(new Date()).filter(p => p.type !== 'literal').map(p => [p.type, p.value]));
-    }
-    function getTehranDateStr() { const p = getTehranNowParts(); return ${p.year}-${p.month}-${p.day}; }
-    function getTehranTimeStr() { const p = getTehranNowParts(); return ${p.hour}:${p.minute}; }
+      let selectedLogDate = getTehranDateStr();
+      let calView = getCurrentJalali();
 
-    function toJulianDay(gy, gm, gd) {
-      const a = Math.floor((14 - gm) / 12); const y = gy + 4800 - a; const m = gm + 12 * a - 3;
-      return gd + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045;
-    }
+      function saveState() {
+        state.updatedAt = new Date().toISOString();
+        try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+        renderAll();
+      }
 
-    function gregorianToJalali(gy, gm, gd) {
-      const jdn = toJulianDay(gy, gm, gd);
-      let depoch = jdn - toJulianDay(475, 3, 1);
-      const cycle = Math.floor(depoch / 1029983); const cyear = depoch % 1029983;
-      let ycycle = cyear === 1029982 ? 2820 : Math.floor((2134 * Math.floor(cyear / 366) + 2816 * (cyear % 366) + 2815) / 1028522) + Math.floor(cyear / 366) + 1;
-      let jy = ycycle + 2820 * cycle + 474; if (jy <= 0) jy--;
-      const jdnDayOfYear = jdn - (toJulianDay(jy, 1, 1) - 1);
-      const jm = jdnDayOfYear <= 186 ? Math.ceil(jdnDayOfYear / 31) : Math.ceil((jdnDayOfYear - 186) / 30) + 6;
-      const jd = jdn - toJulianDay(jy, jm, 1) + 1;
-      return { jy, jm, jd };
-    }
+      function showToast(msg) {
+        const c = document.getElementById('toastContainer');
+        const d = document.createElement('div');
+        d.className = 'toast';
+        d.textContent = msg;
+        c.appendChild(d);
+        setTimeout(() => d.remove(), 2800);
+      }
 
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-function jalaliToGregorian(jy, jm, jd) {
-      const jdn = toJulianDay(jy, jm, jd);
-      let r = jdn + 1401 + Math.floor((Math.floor((4 * jdn + 274277) / 146097) * 3) / 4) - 38;
-      const v = 4 * r + 3; const h = Math.floor((v % 1461) / 4) * 5 + 2;
-      const gd = Math.floor((h % 153) / 5) + 1; const gm = ((Math.floor(h / 153) + 2) % 12) + 1;
-      const gy = Math.floor(v / 1461) - 4716 + Math.floor((14 - gm) / 12);
-      return { gy, gm, gd };
-    }
+      function toFa(v) {
+        return String(v).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]);
+      }
 
-    function jalaliMonthDays(jy, jm) {
-      if (jm <= 6) return 31; if (jm <= 11) return 30;
-      const mod = ((jy - 474) % 2820 + 2820) % 2820;
-      return ((((mod + 38) * 682) % 2816) < 682) ? 30 : 29;
-    }
+      function escapeHtml(s) {
+        return String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+      }
 
-    const JALALI_MONTHS = ['فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور', 'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند'];
-    function getCurrentTehranJalali() { const p = getTehranNowParts(); return gregorianToJalali(Number(p.year), Number(p.month), Number(p.day)); }
-    function toPersianDigits(str) { return String(str).replace(/\d/g, d => '۰۱۲۳۴۵۶۷۸۹'[d]); }
+      function getTehranNow() {
+        try {
+          const fmt = new Intl.DateTimeFormat('en-CA', {
+            timeZone: 'Asia/Tehran', year: 'numeric', month: '2-digit', day: '2-digit',
+            hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false
+          });
+          return Object.fromEntries(fmt.formatToParts(new Date()).filter(p => p.type !== 'literal').map(p => [p.type, p.value]));
+        } catch (e) {
+          const d = new Date(Date.now() + 3.5 * 3600000);
+          return {
+            year: String(d.getUTCFullYear()),
+            month: String(d.getUTCMonth() + 1).padStart(2, '0'),
+            day: String(d.getUTCDate()).padStart(2, '0'),
+            hour: String(d.getUTCHours()).padStart(2, '0'),
+            minute: String(d.getUTCMinutes()).padStart(2, '0'),
+            second: String(d.getUTCSeconds()).padStart(2, '0')
+          };
+        }
+      }
 
-    function updateCountdown() {
-      const p = getTehranNowParts();
-      document.getElementById('cdTehranClock').textContent = ساعت تهران: ${toPersianDigits(${p.hour}:${p.minute}:${p.second})};
-      const diffSec = Math.max(0, Math.floor((Date.parse(state.countdown.targetIso) - Date.now()) / 1000));
-      document.getElementById('cdDays').textContent = toPersianDigits(Math.floor(diffSec / 86400));
-      document.getElementById('cdHours').textContent = toPersianDigits(String(Math.floor((diffSec % 86400) / 3600)).padStart(2, '0'));
-      document.getElementById('cdMinutes').textContent = toPersianDigits(String(Math.floor((diffSec % 3600) / 60)).padStart(2, '0'));
-      document.getElementById('cdSeconds').textContent = toPersianDigits(String(diffSec % 60).padStart(2, '0'));
-      document.getElementById('cdTargetLabel').textContent = تاریخ هدف: ${state.countdown.label};
-    }
+      function getTehranDateStr() {
+        const p = getTehranNow();
+        return `${p.year}-${p.month}-${p.day}`;
+      }
 
-    function openCountdownEditor() {
-      document.getElementById('cdIsoInput').value = state.countdown.targetIso.slice(0, 16);
-      document.getElementById('cdLabelInput').value = state.countdown.label;
-      openModal('countdownModal');
-    }
+      function toJdn(gy, gm, gd) {
+        const a = Math.floor((14 - gm) / 12), y = gy + 4800 - a, m = gm + 12 * a - 3;
+        return gd + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045;
+      }
 
-    function saveCountdownTarget() {
-      const rawDt = document.getElementById('cdIsoInput').value;
-      if (!rawDt) return;
-      state.countdown.targetIso = rawDt.includes('+') ? rawDt : ${rawDt}:00+03:30;
-      state.countdown.label = document.getElementById('cdLabelInput').value.trim() || rawDt;
-      persistState();
-      closeModal('countdownModal');
-      showToast('تاریخ کنکور ذخیره شد.');
-    }
+      function g2j(gy, gm, gd) {
+        const jdn = toJdn(gy, gm, gd);
+        let depoch = jdn - toJdn(475, 3, 1);
+        const cycle = Math.floor(depoch / 1029983), cyear = depoch % 1029983;
+        let ycycle = cyear === 1029982 ? 2820 : Math.floor((2134 * Math.floor(cyear / 366) + 2816 * (cyear % 366) + 2815) / 1028522) + Math.floor(cyear / 366) + 1;
+        let jy = ycycle + 2820 * cycle + 474; if (jy <= 0) jy--;
+        const doy = jdn - (toJdn(jy, 1, 1) - 1);
+        const jm = doy <= 186 ? Math.ceil(doy / 31) : Math.ceil((doy - 186) / 30) + 6;
+        const jd = jdn - toJdn(jy, jm, 1) + 1;
+        return { jy, jm, jd };
+      }
 
-    function switchView(viewName) {
-      document.querySelectorAll('.view-section').forEach(s => s.classList.remove('active'));
-      document.getElementById(view-${viewName})?.classList.add('active');
-      document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === viewName));
-      if (viewName === 'stats') renderStats();
-      if (viewName === 'calendar') renderCalendar();
-      if (viewName === 'planner') { renderTasks(); renderMistakes(); }
-    }
+      function j2g(jy, jm, jd) {
+        const jdn = toJdn(jy, jm, jd);
+        let r = jdn + 1401 + Math.floor((Math.floor((4 * jdn + 274277) / 146097) * 3) / 4) - 38;
+        const v = 4 * r + 3, h = Math.floor((v % 1461) / 4) * 5 + 2;
+        const gd = Math.floor((h % 153) / 5) + 1, gm = ((Math.floor(h / 153) + 2) % 12) + 1;
+        const gy = Math.floor(v / 1461) - 4716 + Math.floor((14 - gm) / 12);
+        return { gy, gm, gd };
+      }
 
-    function openModal(id) { document.getElementById(id).classList.add('open'); }
-    function closeModal(id) { document.getElementById(id).classList.remove('open'); }
-    function showToast(msg) {
-      const c = document.getElementById('toastContainer');
-      const el = document.createElement('div'); el.className = 'toast'; el.textContent = msg;
-      c.appendChild(el); setTimeout(() => el.remove(), 3000);
-    }
+      function jMonthDays(jy, jm) {
+        if (jm <= 6) return 31;
+        if (jm <= 11) return 30;
+        const mod = ((jy - 474) % 2820 + 2820) % 2820;
+        return (((mod + 38) * 682) % 2816) < 682 ? 30 : 29;
+      }
 
-    function computeSubjectMetrics(sub) {
-      const subSessions = state.sessions.filter(s => s.subjectId === sub.id || s.subjectName === sub.name);
-      const totalMinutes = subSessions.reduce((a, s) => a + Number(s.durationMinutes || 0), 0);
-      const totalTests = subSessions.reduce((a, s) => a + Number(s.totalTests || 0), 0);
+      const MONTHS = ['فروردین', 'اردیبهشت', 'خرداد', 'تیر', 'مرداد', 'شهریور', 'مهر', 'آبان', 'آذر', 'دی', 'بهمن', 'اسفند'];
+      function getCurrentJalali() { const p = getTehranNow(); return g2j(Number(p.year), Number(p.month), Number(p.day)); }
 
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-const correct = subSessions.reduce((a, s) => a + Number(s.correctTests || 0), 0);
-      const wrong = subSessions.reduce((a, s) => a + Number(s.wrongTests || 0), 0);
-      const unanswered = subSessions.reduce((a, s) => a + Number(s.unansweredTests || 0), 0);
-      const accuracy = (correct + wrong) > 0 ? Math.round((correct / (correct + wrong)) * 100) : 0;
-      const pct = sub.targetMinutes > 0 ? Math.min(100, Math.round((totalMinutes / sub.targetMinutes) * 100)) : 0;
-      return { subSessions, totalMinutes, totalTests, correct, wrong, unanswered, accuracy, pct };
-    }
+      function switchView(name) {
+        document.querySelectorAll('.view-section').forEach(el => el.classList.remove('active'));
+        const target = document.getElementById('view-' + name);
+        if (target) target.classList.add('active');
+        document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.view === name));
+        if (name === 'stats') renderStats();
+        if (name === 'calendar') renderCalendar();
+        if (name === 'planner') { renderTasks(); renderMistakes(); }
+      }
 
-    function renderSubjects() {
-      const grid = document.getElementById('subjectsGrid');
-      const r = 26, circ = 2 * Math.PI * r;
-      grid.innerHTML = state.subjects.map(sub => {
-        const m = computeSubjectMetrics(sub);
-        const offset = circ - (m.pct / 100) * circ;
-        return <div class="glass-card subject-card">
-          <div class="subject-top">
-            <div><div class="subject-name" onclick="openSubjectDetail('${sub.id}')">${escapeHtml(sub.name)}</div><span class="subject-grade">${escapeHtml(sub.grade || '')}</span></div>
-            <div class="ring-wrap">
-              <svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="${r}" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="6"/><circle cx="32" cy="32" r="${r}" fill="none" stroke="#39FF14" stroke-width="6" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${offset.toFixed(1)}" stroke-linecap="round"/></svg>
-              <div class="ring-text">${toPersianDigits(m.pct)}٪</div>
+      function openModal(id) { const m = document.getElementById(id); if (m) m.classList.add('open'); }
+      function closeModal(id) { const m = document.getElementById(id); if (m) m.classList.remove('open'); }
+
+      function updateCountdown() {
+        const p = getTehranNow();
+        document.getElementById('cdTehranClock').textContent = 'ساعت تهران: ' + toFa(`${p.hour}:${p.minute}:${p.second}`);
+        const targetMs = Date.parse(state.countdown.targetIso) || Date.parse('2027-07-03T08:00:00+03:30');
+        const diff = Math.max(0, Math.floor((targetMs - Date.now()) / 1000));
+        document.getElementById('cdDays').textContent = toFa(Math.floor(diff / 86400));
+        document.getElementById('cdHours').textContent = toFa(String(Math.floor((diff % 86400) / 3600)).padStart(2, '0'));
+        document.getElementById('cdMinutes').textContent = toFa(String(Math.floor((diff % 3600) / 60)).padStart(2, '0'));
+        document.getElementById('cdSeconds').textContent = toFa(String(diff % 60).padStart(2, '0'));
+        document.getElementById('cdTargetLabel').textContent = 'تاریخ هدف: ' + state.countdown.label;
+      }
+
+      function renderSubjects() {
+        const r = 24, circ = 2 * Math.PI * r;
+        document.getElementById('subjectsGrid').innerHTML = state.subjects.map(sub => {
+          const list = state.sessions.filter(s => s.subjectId === sub.id || s.subjectName === sub.name);
+          const mins = list.reduce((a, b) => a + Number(b.durationMinutes || 0), 0);
+          const tests = list.reduce((a, b) => a + Number(b.totalTests || 0), 0);
+          const pct = sub.targetMinutes > 0 ? Math.min(100, Math.round((mins / sub.targetMinutes) * 100)) : 0;
+          const off = circ - (pct / 100) * circ;
+          return `<div class="glass-card subject-card">
+            <div class="subject-top">
+              <div><div class="subject-name">${escapeHtml(sub.name)}</div><span class="subject-grade">${escapeHtml(sub.grade || '')}</span></div>
+              <div class="ring-wrap">
+                <svg viewBox="0 0 58 58"><circle cx="29" cy="29" r="${r}" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="5"/><circle cx="29" cy="29" r="${r}" fill="none" stroke="#39FF14" stroke-width="5" stroke-dasharray="${circ.toFixed(1)}" stroke-dashoffset="${off.toFixed(1)}" stroke-linecap="round"/></svg>
+                <div class="ring-text">${toFa(pct)}٪</div>
+              </div>
             </div>
+            <div class="subject-stats-mini">
+              <div><div class="mini-val">${toFa(mins)} د</div><div class="mini-lbl">مطالعه</div></div>
+              <div><div class="mini-val">${toFa(tests)}</div><div class="mini-lbl">تست</div></div>
+              <div><div class="mini-val">${toFa(sub.targetMinutes)} د</div><div class="mini-lbl">هدف</div></div>
+            </div>
+            <div class="subject-actions">
+              <button type="button" class="btn btn-primary btn-sm" style="flex:1;" data-session-sub="${sub.id}">ثبت مطالعه</button>
+              <button type="button" class="btn btn-glass btn-sm" data-edit-sub="${sub.id}">ویرایش</button>
+            </div>
+          </div>`;
+        }).join('');
+      }
+
+      function renderCalendar() {
+        const { jy, jm } = calView;
+        document.getElementById('jalaliMonthTitle').textContent = MONTHS[jm - 1] + ' ' + toFa(jy);
+        const fg = j2g(jy, jm, 1);
+        const offset = (new Date(Date.UTC(fg.gy, fg.gm - 1, fg.gd)).getUTCDay() + 1) % 7;
+        const days = jMonthDays(jy, jm);
+        const today = getTehranDateStr();
+        let html = '';
+        for (let i = 0; i < offset; i++) html += '<div class="cal-day empty"></div>';
+        for (let d = 1; d <= days; d++) {
+          const g = j2g(jy, jm, d);
+          const iso = `${String(g.gy).padStart(4, '0')}-${String(g.gm).padStart(2, '0')}-${String(g.gd).padStart(2, '0')}`;
+          const min = state.sessions.filter(s => s.sessionDate === iso).reduce((a, b) => a + Number(b.durationMinutes || 0), 0);
+          html += `<div class="cal-day ${iso === today ? 'today' : ''} ${min > 0 ? 'studied' : ''} ${iso === selectedLogDate ? 'selected' : ''}" data-cal-date="${iso}">
+            <span class="cal-num">${toFa(d)}</span>
+            <span class="cal-min">${min > 0 ? toFa(min) + 'د' : ''}</span>
+          </div>`;
+        }
+        document.getElementById('jalaliCalendarGrid').innerHTML = html;
+      }
+
+      function loadDayReport() {
+        const [gy, gm, gd] = selectedLogDate.split('-').map(Number);
+        const j = g2j(gy, gm, gd);
+        document.getElementById('selectedDayTitle').textContent = `گزارش: ${toFa(j.jd)} ${MONTHS[j.jm - 1]} ${toFa(j.jy)}`;
+        const log = state.dailyLogs[selectedLogDate] || {};
+        document.getElementById('repStudyMin').value = log.studyMinutes ?? 0;
+        document.getElementById('repTestCount').value = log.testCount ?? 0;
+        document.getElementById('repSubjects').value = log.subjectsText || '';
+        document.getElementById('repText').value = log.reportText || '';
+        document.getElementById('repNote').value = log.dailyNote || '';
+      }
+
+      function renderTasks() {
+        const days = ['شنبه', 'یک‌شنبه', 'دوشنبه', 'سه‌شنبه', 'چهارشنبه', 'پنج‌شنبه', 'جمعه'];
+        const f = document.getElementById('filterPlanDay').value;
+        const tot = state.tasks.length, done = state.tasks.filter(t => t.completed).length;
+        document.getElementById('dailyPlanProgressLabel').textContent = `درصد تکمیل: ${toFa(tot ? Math.round((done / tot) * 100) : 0)}٪`;
+        const items = f === 'all' ? state.tasks : state.tasks.filter(t => String(t.dayOfWeek) === f);
+        document.getElementById('tasksList').innerHTML = items.length ? items.map(t => `<div class="list-item">
+          <div style="display:flex;gap:8px;align-items:flex-start;">
+            <input type="checkbox" ${t.completed ? 'checked' : ''} data-toggle-task="${t.id}" style="width:18px;height:18px;margin-top:3px;" />
+            <div><strong>${escapeHtml(t.subjectName)}</strong> <span class="tag-pill">${days[t.dayOfWeek]}</span><div class="muted">${escapeHtml(t.topic || '')} • ${toFa(t.targetMinutes)}د • ${toFa(t.targetTests)} تست</div></div>
           </div>
-          <div class="subject-stats-mini">
-            <div><div class="mini-val">${toPersianDigits(m.totalMinutes)} د</div><div class="mini-lbl">مطالعه</div></div>
-            <div><div class="mini-val">${toPersianDigits(m.totalTests)}</div><div class="mini-lbl">تست</div></div>
-            <div><div class="mini-val">${toPersianDigits(sub.targetMinutes)} د</div><div class="mini-lbl">هدف</div></div>
-          </div>
-          <div class="subject-actions">
-            <button class="btn btn-primary btn-sm" style="flex:1;" onclick="openSessionModal('${sub.id}')">ثبت مطالعه</button>
-            <button class="btn btn-glass btn-sm" onclick="openSubjectEdit('${sub.id}')">ویرایش</button>
-            <button class="btn btn-mint btn-sm" onclick="openSubjectDetail('${sub.id}')">جزئیات</button>
-          </div>
-        </div>;
-      }).join('');
-    }
-
-    function openSubjectModal() {
-      document.getElementById('subjectModalTitle').textContent = 'افزودن درس جدید';
-      document.getElementById('editSubjectId').value = '';
-      document.getElementById('subNameInput').value = '';
-      document.getElementById('btnDeleteSubject').style.display = 'none';
-      document.getElementById('subjectDetailBox').style.display = 'none';
-      openModal('subjectModal');
-    }
-
-    function openSubjectEdit(id) {
-      const sub = state.subjects.find(s => s.id === id); if (!sub) return;
-      document.getElementById('subjectModalTitle').textContent = 'ویرایش درس';
-      document.getElementById('editSubjectId').value = sub.id;
-      document.getElementById('subNameInput').value = sub.name;
-      document.getElementById('subGradeInput').value = sub.grade || '';
-      document.getElementById('subTargetMinInput').value = sub.targetMinutes || 1000;
-      document.getElementById('subTargetTestInput').value = sub.targetTests || 500;
-      document.getElementById('btnDeleteSubject').style.display = 'inline-flex';
-      document.getElementById('subjectDetailBox').style.display = 'none';
-      openModal('subjectModal');
-    }
-
-    function openSubjectDetail(id) {
-      const sub = state.subjects.find(s => s.id === id); if (!sub) return;
-      openSubjectEdit(id);
-      const m = computeSubjectMetrics(sub);
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-const box = document.getElementById('subjectDetailBox');
-      box.style.display = 'block';
-      box.innerHTML = <hr style="border-color:rgba(255,255,255,0.08);margin-bottom:10px;" /><div class="muted">صحیح: ${toPersianDigits(m.correct)} | غلط: ${toPersianDigits(m.wrong)} | نزده: ${toPersianDigits(m.unanswered)} | دقت: ${toPersianDigits(m.accuracy)}٪</div>;
-    }
-
-    function saveSubjectForm(e) {
-      e.preventDefault();
-      const id = document.getElementById('editSubjectId').value;
-      const name = document.getElementById('subNameInput').value.trim();
-      const grade = document.getElementById('subGradeInput').value.trim();
-      const targetMinutes = Number(document.getElementById('subTargetMinInput').value || 1000);
-      const targetTests = Number(document.getElementById('subTargetTestInput').value || 500);
-      if (id) {
-        const idx = state.subjects.findIndex(s => s.id === id);
-        if (idx >= 0) state.subjects[idx] = { ...state.subjects[idx], name, grade, targetMinutes, targetTests };
-      } else {
-        state.subjects.push({ id: 'sub-' + Date.now(), name, grade, targetMinutes, targetTests });
+          <button type="button" class="btn btn-danger btn-sm" data-del-task="${t.id}">حذف</button>
+        </div>`).join('') : '<div class="muted">موردی ثبت نشده است.</div>';
       }
-      persistState(); closeModal('subjectModal'); showToast('ذخیره شد.');
-    }
 
-    function deleteCurrentSubject() {
-      const id = document.getElementById('editSubjectId').value;
-      state.subjects = state.subjects.filter(s => s.id !== id);
-      persistState(); closeModal('subjectModal'); showToast('درس حذف شد.');
-    }
-
-    function openSessionModal(preId = null) {
-      populateSubjectSelects();
-      if (preId) document.getElementById('sessSubject').value = preId;
-      document.getElementById('sessDate').value = getTehranDateStr();
-      document.getElementById('sessTime').value = getTehranTimeStr();
-      document.getElementById('sessDuration').value = 60;
-      openModal('sessionModal');
-    }
-
-    function submitStudySession(e) {
-      e.preventDefault();
-      const sub = state.subjects.find(s => s.id === document.getElementById('sessSubject').value);
-      const durationMinutes = Number(document.getElementById('sessDuration').value);
-      const totalTests = Number(document.getElementById('sessTotalTests').value || 0);
-      const correctTests = Number(document.getElementById('sessCorrect').value || 0);
-      const wrongTests = Number(document.getElementById('sessWrong').value || 0);
-      const unansweredTests = Number(document.getElementById('sessUnanswered').value || 0);
-      const sessionDate = document.getElementById('sessDate').value;
-      const sessionTime = document.getElementById('sessTime').value;
-      if (!sub || durationMinutes <= 0) return;
-      if (correctTests + wrongTests > totalTests && totalTests > 0) {
-        showToast('جمع صحیح و غلط از کل تست بیشتر است.'); return;
+      function renderMistakes() {
+        document.getElementById('mistakesList').innerHTML = state.mistakes.length ? state.mistakes.map(m => `<div class="list-item">
+          <div><strong>${escapeHtml(m.subjectName)}</strong> • <span style="color:var(--mint);">${escapeHtml(m.topic || '')}</span><div>${escapeHtml(m.questionDesc)}</div><div class="muted">علت: ${escapeHtml(m.cause || '-')} | نکته: ${escapeHtml(m.solutionNote || '-')}</div></div>
+          <button type="button" class="btn btn-danger btn-sm" data-del-mistake="${m.id}">حذف</button>
+        </div>`).join('') : '<div class="muted">اشتباهی ثبت نشده است.</div>';
       }
-      const dedupKey = ${sub.id}|${sessionDate}|${sessionTime}|${durationMinutes}|${totalTests};
-      if (state.sessions.some(s => s.dedupKey === dedupKey)) {
-        showToast('جلسه تکراری ثبت نمی‌شود.'); return;
+
+      function renderStats() {
+        const totMin = state.sessions.reduce((a, b) => a + Number(b.durationMinutes || 0), 0);
+        const totTests = state.sessions.reduce((a, b) => a + Number(b.totalTests || 0), 0);
+        const cor = state.sessions.reduce((a, b) => a + Number(b.correctTests || 0), 0);
+        const wrg = state.sessions.reduce((a, b) => a + Number(b.wrongTests || 0), 0);
+        const acc = (cor + wrg) > 0 ? Math.round((cor / (cor + wrg)) * 100) : 0;
+        document.getElementById('statsKpiGrid').innerHTML = `
+          <div class="glass-card"><div class="muted">کل مطالعه</div><strong>${toFa(totMin)} د</strong></div>
+          <div class="glass-card"><div class="muted">کل تست</div><strong>${toFa(totTests)}</strong></div>
+          <div class="glass-card"><div class="muted">دقت</div><strong>${toFa(acc)}٪</strong></div>
+          <div class="glass-card"><div class="muted">صحیح / غلط</div><strong>${toFa(cor + '/' + wrg)}</strong></div>
+        `;
+        const bc = document.getElementById('barChartCanvas'), bctx = bc.getContext('2d');
+        bctx.clearRect(0, 0, bc.width, bc.height);
+        const vals = [];
+        for (let i = 6; i >= 0; i--) {
+          const d = new Date(Date.parse(getTehranDateStr() + 'T00:00:00Z') - i * 86400000).toISOString().slice(0, 10);
+          vals.push(state.sessions.filter(s => s.sessionDate === d).reduce((a, b) => a + Number(b.durationMinutes || 0), 0));
+        }
+        const max = Math.max(60, ...vals);
+        vals.forEach((v, i) => {
+          const h = Math.round((v / max) * 125);
+          bctx.fillStyle = '#39FF14';
+          bctx.fillRect(30 + i * 64, 175 - h, 38, h);
+          bctx.fillStyle = '#F5FCF8';
+          bctx.font = '12px Vazirmatn, sans-serif';
+          bctx.fillText(toFa(v), 36 + i * 64, 168 - h);
+        });
       }
-      state.sessions.push({
-        id: 'sess-' + Date.now(), subjectId: sub.id, subjectName: sub.name,
-        grade: document.getElementById('sessGrade').value, topic: document.getElementById('sessTopic').value.trim(),
-        durationMinutes, totalTests, correctTests, wrongTests, unansweredTests,
-        notes: document.getElementById('sessNotes').value.trim(), sessionDate, sessionTime, dedupKey
+
+      function getLiveSec() {
+        const run = (state.timer.running && state.timer.startedAtMs) ? Math.max(0, Math.floor((Date.now() - state.timer.startedAtMs) / 1000)) : 0;
+        const tot = state.timer.elapsedBeforeRunSec + run;
+        return state.timer.mode === 'stopwatch' ? tot : Math.max(0, state.timer.durationSec - tot);
+      }
+
+      function tickTimer() {
+        const s = getLiveSec();
+        document.getElementById('timerClock').textContent = `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+        document.getElementById('timerPhaseLabel').textContent = `${state.timer.phase === 'break' ? 'استراحت' : 'مطالعه'} • ${state.timer.running ? 'در حال اجرا' : 'آماده'}`;
+      }
+
+      function renderAll() {
+        const today = getTehranDateStr();
+        const tMin = state.sessions.filter(s => s.sessionDate === today).reduce((a, b) => a + Number(b.durationMinutes || 0), 0);
+        const tTest = state.sessions.filter(s => s.sessionDate === today).reduce((a, b) => a + Number(b.totalTests || 0), 0);
+        document.getElementById('kpiTodayStudy').textContent = toFa(tMin) + ' دقیقه';
+        document.getElementById('kpiTodayTests').textContent = toFa(tTest) + ' تست';
+        const target = state.reminders.dailyTargetMinutes || 360;
+        const b = document.getElementById('reminderBanner');
+        b.className = tMin >= target ? 'gentle-banner good' : 'gentle-banner';
+        b.textContent = tMin >= target ? 'عالیه! به هدف روزانه رسیدی.' : `یادآور ملایم: تا هدف روزانه (${toFa(target)} دقیقه)، ${toFa(Math.max(0, target - tMin))} دقیقه مانده است.`;
+
+        const opts = state.subjects.map(s => `<option value="${s.id}">${escapeHtml(s.name)}</option>`).join('');
+        const nOpts = state.subjects.map(s => `<option value="${escapeHtml(s.name)}">${escapeHtml(s.name)}</option>`).join('');
+        document.getElementById('sessSubject').innerHTML = opts;
+        document.getElementById('timerSubjectSelect').innerHTML = opts;
+        document.getElementById('taskSubject').innerHTML = nOpts;
+        document.getElementById('mistakeSubject').innerHTML = nOpts;
+
+        renderSubjects();
+        renderCalendar();
+        loadDayReport();
+        renderTasks();
+        renderMistakes();
+        tickTimer();
+
+        document.getElementById('recentSessionsList').innerHTML = state.sessions.slice().reverse().slice(0, 6).map(s =>
+          `<div class="list-item"><div><strong>${escapeHtml(s.subjectName)}</strong> — <span style="color:var(--neon-lime);">${toFa(s.durationMinutes)} دقیقه</span><div class="muted">${toFa(s.sessionDate)} • تست: ${toFa(s.totalTests)}</div></div></div>`
+        ).join('') || '<div class="muted">جلسه‌ای ثبت نشده است.</div>';
+
+        document.getElementById('examsList').innerHTML = state.exams.map(e =>
+          `<div class="list-item"><div><strong>${escapeHtml(e.name)}</strong> <span class="muted">${toFa(e.date || '')} ${e.taraz ? '• تراز ' + toFa(e.taraz) : ''}</span></div></div>`
+        ).join('');
+      }
+
+      // Bind Events Safely
+      document.querySelectorAll('.nav-btn').forEach(btn => btn.addEventListener('click', () => switchView(btn.dataset.view)));
+      document.querySelectorAll('[data-close]').forEach(btn => btn.addEventListener('click', () => closeModal(btn.dataset.close)));
+      document.getElementById('btnMoreTop').addEventListener('click', () => openModal('moreToolsModal'));
+      document.getElementById('btnEditCountdown').addEventListener('click', () => {
+        document.getElementById('cdIsoInput').value = state.countdown.targetIso.slice(0, 16);
+        document.getElementById('cdLabelInput').value = state.countdown.label;
+        openModal('countdownModal');
       });
-      persistState(); closeModal('sessionModal'); showToast('جلسه مطالعه ثبت شد.');
-    }
-
-    function setTimerMode(mode) { state.timer.mode = mode; resetTimer(); }
-    function applyPreset(mins, phase) {
-      state.timer.mode = 'countdown'; state.timer.phase = phase; state.timer.durationSec = mins * 60;
-      state.timer.elapsedBeforeRunSec = 0; state.timer.running = false; state.timer.startedAtMs = null;
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-document.getElementById('timerCustomMinutes').value = mins; persistState();
-    }
-    function setCustomTimerMinutes(v) {
-      state.timer.durationSec = Math.max(1, Number(v || 25)) * 60;
-      state.timer.elapsedBeforeRunSec = 0; state.timer.running = false; persistState();
-    }
-    function startTimer() { state.timer.subjectId = document.getElementById('timerSubjectSelect').value; state.timer.running = true; state.timer.startedAtMs = Date.now(); persistState(); }
-    function pauseTimer() {
-      if (state.timer.running && state.timer.startedAtMs) state.timer.elapsedBeforeRunSec += Math.max(0, Math.floor((Date.now() - state.timer.startedAtMs) / 1000));
-      state.timer.running = false; state.timer.startedAtMs = null; persistState();
-    }
-    function resumeTimer() { if (!state.timer.running) { state.timer.running = true; state.timer.startedAtMs = Date.now(); persistState(); } }
-    function resetTimer() { state.timer.running = false; state.timer.startedAtMs = null; state.timer.elapsedBeforeRunSec = 0; persistState(); }
-    function getLiveTimerSeconds() {
-      const run = (state.timer.running && state.timer.startedAtMs) ? Math.max(0, Math.floor((Date.now() - state.timer.startedAtMs) / 1000)) : 0;
-      const tot = state.timer.elapsedBeforeRunSec + run;
-      return state.timer.mode === 'stopwatch' ? tot : Math.max(0, state.timer.durationSec - tot);
-    }
-    function finishAndLogTimer() {
-      const run = (state.timer.running && state.timer.startedAtMs) ? Math.max(0, Math.floor((Date.now() - state.timer.startedAtMs) / 1000)) : 0;
-      const mins = Math.max(1, Math.round((state.timer.elapsedBeforeRunSec + run) / 60));
-      const sub = state.subjects.find(s => s.id === (document.getElementById('timerSubjectSelect').value  state.timer.subjectId))  state.subjects[0];
-      resetTimer();
-      if (state.timer.phase === 'study') {
-        state.sessions.push({ id: 'sess-' + Date.now(), subjectId: sub.id, subjectName: sub.name, grade: 'دوازدهم', topic: 'تایمر مطالعه', durationMinutes: mins, totalTests: 0, correctTests: 0, wrongTests: 0, unansweredTests: 0, notes: '', sessionDate: getTehranDateStr(), sessionTime: getTehranTimeStr(), dedupKey: 'tm-' + Date.now() });
-        persistState(); showToast(${mins} دقیقه برای ${sub.name} ثبت شد.);
-      }
-    }
-    function tickTimerUi() {
-      const sec = getLiveTimerSeconds();
-      document.getElementById('timerClock').textContent = ${String(Math.floor(sec / 60)).padStart(2, '0')}:${String(sec % 60).padStart(2, '0')};
-      document.getElementById('timerPhaseLabel').textContent = ${state.timer.phase === 'break' ? 'استراحت' : 'مطالعه'} • ${state.timer.running ? 'در حال اجرا' : 'آماده'};
-      if (state.timer.mode === 'countdown' && state.timer.running && sec === 0) finishAndLogTimer();
-    }
-
-    function shiftJalaliMonth(d) {
-      currentJalaliView.jm += d;
-      while (currentJalaliView.jm < 1) { currentJalaliView.jm += 12; currentJalaliView.jy--; }
-      while (currentJalaliView.jm > 12) { currentJalaliView.jm -= 12; currentJalaliView.jy++; }
-      renderCalendar();
-    }
-    function goJalaliToday() { currentJalaliView = getCurrentTehranJalali(); selectedLogDate = getTehranDateStr(); renderCalendar(); loadSelectedDayReport(); }
-
-    function renderCalendar() {
-      const { jy, jm } = currentJalaliView;
-      document.getElementById('jalaliMonthTitle').textContent = ${JALALI_MONTHS[jm - 1]} ${toPersianDigits(jy)};
-      const fg = jalaliToGregorian(jy, jm, 1);
-      const offset = (new Date(Date.UTC(fg.gy, fg.gm - 1, fg.gd)).getUTCDay() + 1) % 7;
-      const days = jalaliMonthDays(jy, jm);
-      const todayStr = getTehranDateStr();
-      let html = '';
-      for (let i = 0; i < offset; i++) html += '<div class="cal-day empty"></div>';
-      for (let d = 1; d <= days; d++) {
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-const g = jalaliToGregorian(jy, jm, d);
-        const iso = ${String(g.gy).padStart(4, '0')}-${String(g.gm).padStart(2, '0')}-${String(g.gd).padStart(2, '0')};
-        const min = state.sessions.filter(s => s.sessionDate === iso).reduce((a, b) => a + Number(b.durationMinutes  0), 0) + Number(state.dailyLogs[iso]?.studyMinutes  0);
-        const hasRep = Boolean(state.dailyLogs[iso]?.reportText || state.dailyLogs[iso]?.dailyNote);
-        html += <div class="cal-day ${iso === todayStr ? 'today' : ''} ${min > 0 ? 'studied' : ''} ${iso === selectedLogDate ? 'selected' : ''}" onclick="selectCalDay('${iso}')">
-          <span class="cal-num">${toPersianDigits(d)}</span>
-          <div class="cal-dots">${min > 0 ? '<span class="dot-study"></span>' : ''}${hasRep ? '<span class="dot-report"></span>' : ''}</div>
-          <span class="cal-min">${min > 0 ? toPersianDigits(min) + 'د' : ''}</span>
-        </div>;
-      }
-      document.getElementById('jalaliCalendarGrid').innerHTML = html;
-    }
-    function selectCalDay(iso) { selectedLogDate = iso; renderCalendar(); loadSelectedDayReport(); }
-    function loadSelectedDayReport() {
-      const [gy, gm, gd] = selectedLogDate.split('-').map(Number);
-      const j = gregorianToJalali(gy, gm, gd);
-      document.getElementById('selectedDayTitle').textContent = گزارش: ${toPersianDigits(j.jd)} ${JALALI_MONTHS[j.jm - 1]} ${toPersianDigits(j.jy)};
-      const log = state.dailyLogs[selectedLogDate] || {};
-      document.getElementById('repStudyMin').value = log.studyMinutes ?? 0;
-      document.getElementById('repTestCount').value = log.testCount ?? 0;
-      document.getElementById('repSubjects').value = log.subjectsText || '';
-      document.getElementById('repText').value = log.reportText || '';
-      document.getElementById('repNote').value = log.dailyNote || '';
-      document.getElementById('repPhotoPreview').innerHTML = log.photoData ? <img src="${log.photoData}" style="max-width:120px;border-radius:8px;" /> : '';
-      document.getElementById('repAudioPreview').innerHTML = log.audioData ? <audio controls src="${log.audioData}" style="width:100%;height:32px;"></audio> : '';
-    }
-    function handleFileAttachment(ev, kind) {
-      const f = ev.target.files?.[0]; if (!f) return;
-      const r = new FileReader();
-      r.onload = () => {
-        state.dailyLogs[selectedLogDate] = { ...(state.dailyLogs[selectedLogDate] || {}), [kind === 'photo' ? 'photoData' : 'audioData']: r.result };
-        persistState(); loadSelectedDayReport(); showToast('پیوست ذخیره شد.');
-      };
-      r.readAsDataURL(f);
-    }
-    function saveDailyReport() {
-      state.dailyLogs[selectedLogDate] = {
-        ...(state.dailyLogs[selectedLogDate] || {}),
-        studyMinutes: Number(document.getElementById('repStudyMin').value || 0),
-        testCount: Number(document.getElementById('repTestCount').value || 0),
-        subjectsText: document.getElementById('repSubjects').value.trim(),
-        reportText: document.getElementById('repText').value.trim(),
-        dailyNote: document.getElementById('repNote').value.trim()
-      };
-      persistState(); showToast('گزارش روزانه ذخیره شد.');
-    }
-    function deleteDailyReport() { delete state.dailyLogs[selectedLogDate]; persistState(); loadSelectedDayReport(); showToast('گزارش حذف شد.'); }
-
-    function switchPlannerTab(t) {
-      document.getElementById('tabPlanner').classList.toggle('active', t === 'planner');
-      document.getElementById('tabMistakes').classList.toggle('active', t === 'mistakes');
-      document.getElementById('plannerSubView').style.display = t === 'planner' ? 'block' : 'none';
-      document.getElementById('mistakesSubView').style.display = t === 'mistakes' ? 'block' : 'none';
-    }
-    function addStudyTask() {
-      state.tasks.push({
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-id: 'tk-' + Date.now(), subjectName: document.getElementById('taskSubject').value,
-        topic: document.getElementById('taskTopic').value.trim(), dayOfWeek: Number(document.getElementById('taskDayOfWeek').value),
-        startTime: document.getElementById('taskStart').value, endTime: document.getElementById('taskEnd').value,
-        targetMinutes: Number(document.getElementById('taskDuration').value  60), targetTests: Number(document.getElementById('taskTests').value  0),
-        completed: false
+      document.getElementById('btnSaveCountdown').addEventListener('click', () => {
+        const v = document.getElementById('cdIsoInput').value;
+        if (!v) return;
+        state.countdown.targetIso = v.includes('+') ? v : v + ':00+03:30';
+        state.countdown.label = document.getElementById('cdLabelInput').value.trim() || v;
+        saveState(); updateCountdown(); closeModal('countdownModal'); showToast('تاریخ کنکور ذخیره شد.');
       });
-      document.getElementById('taskTopic').value = ''; persistState(); showToast('فعالیت افزوده شد.');
-    }
-    function toggleTask(id) { const t = state.tasks.find(x => x.id === id); if (t) { t.completed = !t.completed; persistState(); } }
-    function deleteTask(id) { state.tasks = state.tasks.filter(x => x.id !== id); persistState(); }
-    function renderTasks() {
-      const days = ['شنبه', 'یک‌شنبه', 'دوشنبه', 'سه‌شنبه', 'چهارشنبه', 'پنج‌شنبه', 'جمعه'];
-      const f = document.getElementById('filterPlanDay').value;
-      const tot = state.tasks.length, done = state.tasks.filter(t => t.completed).length;
-      document.getElementById('dailyPlanProgressLabel').textContent = درصد تکمیل: ${toPersianDigits(tot ? Math.round((done / tot) * 100) : 0)}٪;
-      const items = f === 'all' ? state.tasks : state.tasks.filter(t => String(t.dayOfWeek) === f);
-      document.getElementById('tasksList').innerHTML = items.length ? items.map(t => <div class="list-item"><div style="display:flex;gap:8px;align-items:flex-start;"><input type="checkbox" ${t.completed ? 'checked' : ''} onchange="toggleTask('${t.id}')" style="width:18px;height:18px;margin-top:3px;" /><div><strong>${escapeHtml(t.subjectName)}</strong> <span class="tag-pill">${days[t.dayOfWeek]}</span><div class="muted">${escapeHtml(t.topic || '')} • ${toPersianDigits(t.startTime)}-${toPersianDigits(t.endTime)} • ${toPersianDigits(t.targetMinutes)}د</div></div></div><button class="btn btn-danger btn-sm" onclick="deleteTask('${t.id}')">حذف</button></div>).join('') : '<div class="muted">موردی ثبت نشده است.</div>';
-    }
 
-    function addMistake() {
-      const q = document.getElementById('mistakeQuestion').value.trim(); if (!q) return;
-      state.mistakes.unshift({ id: 'm-' + Date.now(), subjectName: document.getElementById('mistakeSubject').value, topic: document.getElementById('mistakeTopic').value.trim(), reviewStatus: document.getElementById('mistakeStatus').value, forReview: true, questionDesc: q, cause: document.getElementById('mistakeCause').value.trim(), solutionNote: document.getElementById('mistakeSolution').value.trim(), dateStr: getTehranDateStr() });
-      document.getElementById('mistakeQuestion').value = ''; persistState(); showToast('اشتباه ثبت شد.');
-    }
-    function toggleMistakeReview(id) { const m = state.mistakes.find(x => x.id === id); if (m) { m.forReview = !m.forReview; persistState(); } }
-    function deleteMistake(id) { state.mistakes = state.mistakes.filter(x => x.id !== id); persistState(); }
-    function renderMistakes() {
-      const q = (document.getElementById('mistakeSearch').value || '').trim().toLowerCase();
-      const sf = document.getElementById('mistakeFilterSubject').value;
-      const rf = document.getElementById('mistakeFilterReview').value;
-      const list = state.mistakes.filter(m => (sf === 'all'  m.subjectName === sf) && (rf !== 'reviewOnly'  m.forReview) && (!q || ${m.subjectName} ${m.topic} ${m.questionDesc} ${m.solutionNote}.toLowerCase().includes(q)));
-      document.getElementById('mistakesList').innerHTML = list.length ? list.map(m => `<div class="list-item"><div><strong>${escapeHtml(m.subjectName)}</strong> • <span style="color:var(--mint);">${escapeHtml(m.topic  '')}</span> ${m.forReview ? '<span class="tag-pill">مرور مجدد</span>' : ''}<div>${escapeHtml(m.questionDesc)}</div><div class="muted">علت: ${escapeHtml(m.cause  '-')} | نکته: ${escapeHtml(m.solutionNote || '-')}</div></div><div style="display:flex;flex-direction:column;gap:6px;"><button class="btn btn-mint btn-sm"
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-onclick="toggleMistakeReview('${m.id}')">تغییر مرور</button><button class="btn btn-danger btn-sm" onclick="deleteMistake('${m.id}')">حذف</button></div></div>).join('') : '<div class="muted">موردی یافت نشد.</div>';
-    }
-
-    function computeStreak() {
-      const map = {};
-      state.sessions.forEach(s => { map[s.sessionDate] = (map[s.sessionDate] || 0) + Number(s.durationMinutes || 0); });
-      const best = Object.values(map).reduce((a, b) => Math.max(a, b), 0);
-      let streak = 0, cur = new Date(Date.parse(getTehranDateStr() + 'T00:00:00Z'));
-      if (!map[cur.toISOString().slice(0, 10)]) cur = new Date(cur.getTime() - 86400000);
-      while (map[cur.toISOString().slice(0, 10)] > 0) { streak++; cur = new Date(cur.getTime() - 86400000); }
-      return { streak, best };
-    }
-
-    function renderStats() {
-      const totMin = state.sessions.reduce((a, b) => a + Number(b.durationMinutes || 0), 0);
-      const totTests = state.sessions.reduce((a, b) => a + Number(b.totalTests || 0), 0);
-      const cor = state.sessions.reduce((a, b) => a + Number(b.correctTests || 0), 0);
-      const wrg = state.sessions.reduce((a, b) => a + Number(b.wrongTests || 0), 0);
-      const un = state.sessions.reduce((a, b) => a + Number(b.unansweredTests || 0), 0);
-      const acc = (cor + wrg) > 0 ? Math.round((cor / (cor + wrg)) * 100) : 0;
-      document.getElementById('statsKpiGrid').innerHTML = <div class="glass-card"><div class="muted">کل مطالعه</div><strong>${toPersianDigits(totMin)} د</strong></div><div class="glass-card"><div class="muted">کل تست</div><strong>${toPersianDigits(totTests)}</strong></div><div class="glass-card"><div class="muted">دقت</div><strong>${toPersianDigits(acc)}٪</strong></div><div class="glass-card"><div class="muted">صحیح/غلط/نزده</div><strong>${toPersianDigits(${cor}/${wrg}/${un})}</strong></div>`;
-      drawBar(); drawPie(cor, wrg, un); drawLine();
-    }
-
-    function drawBar() {
-      const c = document.getElementById('barChartCanvas'), ctx = c.getContext('2d'); ctx.clearRect(0, 0, c.width, c.height);
-      const vals = [];
-      for (let i = 6; i >= 0; i--) {
-        const d = new Date(Date.parse(getTehranDateStr() + 'T00:00:00Z') - i * 86400000).toISOString().slice(0, 10);
-        vals.push(state.sessions.filter(s => s.sessionDate === d).reduce((a, b) => a + Number(b.durationMinutes || 0), 0));
-      }
-      const max = Math.max(60, ...vals);
-      vals.forEach((v, i) => {
-        const h = Math.round((v / max) * 130);
-        ctx.fillStyle = '#39FF14'; ctx.fillRect(34 + i * 64, 180 - h, 40, h);
-        ctx.fillStyle = '#F4FBF7'; ctx.font = '12px Vazirmatn'; ctx.fillText(toPersianDigits(v), 42 + i * 64, 172 - h);
+      document.getElementById('btnOpenSession').addEventListener('click', () => openModal('sessionModal'));
+      document.getElementById('btnOpenAddSubject').addEventListener('click', () => {
+        document.getElementById('editSubjectId').value = '';
+        document.getElementById('subNameInput').value = '';
+        document.getElementById('btnDeleteSubject').style.display = 'none';
+        openModal('subjectModal');
       });
-    }
 
-    function drawPie(cor, wrg, un) {
-      const c = document.getElementById('pieChartCanvas'), ctx = c.getContext('2d'); ctx.clearRect(0, 0, c.width, c.height);
-      const tot = cor + wrg + un; if (!tot) return;
-      let a0 = -Math.PI / 2;
-      [[cor, '#39FF14'], [wrg, '#FFB830'], [un, '#5CF2B8']].forEach(([v, col]) => {
-        const ang = (v / tot) * Math.PI * 2;
-        ctx.beginPath(); ctx.moveTo(110, 110); ctx.arc(110, 110, 65, a0, a0 + ang); ctx.closePath();
-        ctx.fillStyle = col; ctx.fill(); a0 += ang;
+      document.getElementById('subjectsGrid').addEventListener('click', (e) => {
+        const sBtn = e.target.closest('[data-session-sub]');
+        if (sBtn) { document.getElementById('sessSubject').value = sBtn.dataset.sessionSub; openModal('sessionModal'); return; }
+        const eBtn = e.target.closest('[data-edit-sub]');
+        if (eBtn) {
+          const sub = state.subjects.find(x => x.id === eBtn.dataset.editSub);
+          if (!sub) return;
+          document.getElementById('editSubjectId').value = sub.id;
+          document.getElementById('subNameInput').value = sub.name;
+          document.getElementById('subTargetMinInput').value = sub.targetMinutes;
+          document.getElementById('subTargetTestInput').value = sub.targetTests;
+          document.getElementById('btnDeleteSubject').style.display = 'inline-flex';
+          openModal('subjectModal');
+        }
       });
-    }
 
-    function drawLine() {
-      const c = document.getElementById('lineChartCanvas'), ctx = c.getContext('2d'); ctx.clearRect(0, 0, c.width, c.height);
-      const mins = state.subjects.map(s => state.sessions.filter(x => x.subjectId === s.id).reduce((a, b) => a + Number(b.durationMinutes || 0), 0));
-      const max = Math.max(60, ...mins), step = (c.width - 80) / Math.max(1, mins.length - 1);
-      ctx.strokeStyle = '#5CF2B8'; ctx.lineWidth = 3; ctx.beginPath();
-      mins.forEach((m, i) => { const x = 40 + i * step, y = 175 - (m / max) * 125; if (i === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y); });
-      ctx.stroke();
-    }
-
-‌ ‌𝐀̶, [12/1/2026 10:31 PM]
-function switchMoreTab(t) {
-      ['backup', 'exams', 'resources'].forEach(k => {
-        document.getElementById(mTab${k[0].toUpperCase() + k.slice(1)}).classList.toggle('active', k === t);
-        document.getElementById(more${k[0].toUpperCase() + k.slice(1)}Section).style.display = k === t ? 'block' : 'none';
+      document.getElementById('subjectForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const id = document.getElementById('editSubjectId').value;
+        const name = document.getElementById('subNameInput').value.trim();
+        const targetMinutes = Number(document.getElementById('subTargetMinInput').value || 1000);
+        const targetTests = Number(document.getElementById('subTargetTestInput').value || 500);
+        if (!name) return;
+        if (id) {
+          const i = state.subjects.findIndex(x => x.id === id);
+          if (i >= 0) state.subjects[i] = { ...state.subjects[i], name, targetMinutes, targetTests };
+        } else {
+          state.subjects.push({ id: 'sub-' + Date.now(), name, grade: 'دهم، یازدهم و دوازدهم', targetMinutes, targetTests });
+        }
+        saveState(); closeModal('subjectModal'); showToast('درس ذخیره شد.');
       });
-    }
-    function addExamRecord() {
-      const name = document.getElementById('examName').value.trim(); if (!name) return;
-      state.exams.unshift({ id: 'ex-' + Date.now(), name, date: document.getElementById('examDate').value.trim(), taraz: document.getElementById('examTaraz').value });
-      persistState(); renderExams();
-    }
-    function renderExams() { document.getElementById('examsList').innerHTML = state.exams.map(e => <div class="list-item"><div><strong>${escapeHtml(e.name)}</strong> <span class="muted">${toPersianDigits(e.date)} ${e.taraz ? '• تراز ' + toPersianDigits(e.taraz) : ''}</span></div></div>).join(''); }
-    function addResource() {
-      const title = document.getElementById('resTitle').value.trim(); if (!title) return;
-      state.resources.unshift({ id: 'r-' + Date.now(), title, publisher: document.getElementById('resPublisher').value.trim(), subjectName: document.getElementById('resSubject').value, resourceType: document.getElementById('resType').value, studyStatus: document.getElementById('resStatus').value });
-      persistState(); renderResources();
-    }
-    function renderResources() { document.getElementById('resourcesList').innerHTML = state.resources.map(r => <div class="list-item"><div><strong>${escapeHtml(r.title)}</strong> <span class="tag-pill">${escapeHtml(r.subjectName)}</span> <span class="muted">${escapeHtml(r.studyStatus)}</span></div></div>).join(''); }
 
-    async function sendAiMessage() {
-      const inp = document.getElementById('aiPromptInput'), txt = inp.value.trim(); if (!txt) return; inp.value = '';
-      const box = document.getElementById('chatBox');
-      box.innerHTML += <div class="msg user">${escapeHtml(txt)}</div>;
-      const bot = document.createElement('div'); bot.className = 'msg assistant'; bot.textContent = 'در حال بررسی...'; box.appendChild(bot);
-      try {
-        const res = await fetch(sbConfig.aiEndpoint || '/api/assistant', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: [{ role: 'user', content: txt }] }) });
-        const d = await res.json();
-        bot.textContent = (res.ok && d.ok && d.reply) ? d.reply : (d.message || 'سرویس هوش مصنوعی در سمت سرور هنوز پیکربندی نشده است.');
-      } catch (e) { bot.textContent = 'اتصال به سرور دستیار برقرار نشد. کلید API باید در محیط سرور تنظیم شود.'; }
-    }
+      document.getElementById('btnDeleteSubject').addEventListener('click', () => {
+        const id = document.getElementById('editSubjectId').value;
+        state.subjects = state.subjects.filter(x => x.id !== id);
+        saveState(); closeModal('subjectModal'); showToast('درس حذف شد.');
+      });
 
-    function saveSupabaseConfig() {
-      sbConfig = { ...sbConfig, url: document.getElementById('sbUrlInput').value.trim().replace(/\/+$/, ''), anonKey: document.getElementById('sbAnonInput').value.trim() };
-      localStorage.setItem(CONFIG_KEY, JSON.stringify(sbConfig)); syncNow(true); showToast('تنظیمات ذخیره شد.');
-    }
+      document.getElementById('sessionForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const sub = state.subjects.find(x => x.id === document.getElementById('sessSubject').value) || state.subjects[0];
+        state.sessions.push({
+          id: 'sess-' + Date.now(), subjectId: sub.id, subjectName: sub.name,
+          durationMinutes: Number(document.getElementById('sessDuration').value || 30),
+          totalTests: Number(document.getElementById('sessTotalTests').value || 0),
+          correctTests: Number(document.getElementById('sessCorrect').value || 0),
+          wrongTests: Number(document.getElementById('sessWrong').value || 0),
+          topic: document.getElementById('sessTopic').value.trim(),
+          sessionDate: getTehranDateStr()
+        });
+        saveState(); closeModal('sessionModal'); showToast('جلسه ثبت شد.');
+      });
 
-    async function syncNow(pull = false) {
-      const pill = document.getElementById('syncStatusPill');
-      if (!navigator.onLine) { pill.textContent = 'آفلاین'; pill.className = 'pill-status offline'; return; }
-      if (!sbConfig.url || !sbConfig.anonKey) { pill.textContent = 'محلی'; pill.className = 'pill-status'; return; }
-      try {
-        const h = { apikey: sbConfig.anonKey, Authorization: Bearer ${sbConfig.anonKey}, 'Content-Type': 'application/json', Prefer: 'resolution=merge-duplicates' };
-        if (pull) {
-          const gr = await fetch(${sbConfig.url}/rest/v1/shared_state?id=eq.default_workspace&select=payload,updated_at, { headers: h });
-          if (gr.ok) { const rows = await gr.json(); if (rows[0]?.payload && Date.parse(rows[0].updated_at) > Date.parse(state.updatedAt) && !offlineQueue.length) { state = { ...createInitialState(), ...rows[0].payload }; localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); renderAll(); } }
+      // Timer controls
+      document.querySelectorAll('[data-preset]').forEach(b => b.addEventListener('click', () => {
+        const [m, p] = b.dataset.preset.split(',');
+        state.timer = { mode: 'countdown', phase: p, durationSec: Number(m) * 60, elapsedBeforeRunSec: 0, running: false, startedAtMs: null, subjectId: state.timer.subjectId };
+        document.getElementById('timerCustomMinutes').value = m;
+        saveState();
+      }));
+      document.getElementById('btnTimerStart').addEventListener('click', () => { state.timer.running = true; state.timer.startedAtMs = Date.now(); saveState(); });
+      document.getElementById('btnTimerPause').addEventListener('click', () => {
+        if (state.timer.running && state.timer.startedAtMs) state.timer.elapsedBeforeRunSec += Math.floor((Date.now() - state.timer.startedAtMs) / 1000);
+        state.timer.running = false; state.timer.startedAtMs = null; saveState();
+      });
+      document.getElementById('btnTimerResume').addEventListener('click', () => { if (!state.timer.running) { state.timer.running = true; state.timer.startedAtMs = Date.now(); saveState(); } });
+      document.getElementById('btnTimerReset').addEventListener('click', () => { state.timer.running = false; state.timer.startedAtMs = null; state.timer.elapsedBeforeRunSec = 0; saveState(); });
+      document.getElementById('btnTimerLog').addEventListener('click', () => {
+        const run = (state.timer.running && state.timer.startedAtMs) ? Math.floor((Date.now() - state.timer.startedAtMs) / 1000) : 0;
+        const mins = Math.max(1, Math.round((state.timer.elapsedBeforeRunSec + run) / 60));
+        const sub = state.subjects.find(x => x.id === document.getElementById('timerSubjectSelect').value) || state.subjects[0];
+        state.timer.running = false; state.timer.startedAtMs = null; state.timer.elapsedBeforeRunSec = 0;
+        state.sessions.push({ id: 'sess-' + Date.now(), subjectId: sub.id, subjectName: sub.name, durationMinutes: mins, totalTests: 0, correctTests: 0, wrongTests: 0, topic: 'تایمر مطالعه', sessionDate: getTehranDateStr() });
+        saveState(); showToast(`${mins} دقیقه ثبت شد.`);
+      });
+
+      // Calendar controls
+      document.getElementById('btnPrevMonth').addEventListener('click', () => { calView.jm--; if (calView.jm < 1) { calView.jm = 12; calView.jy--; } renderCalendar(); });
+      document.getElementById('btnNextMonth').addEventListener('click', () => { calView.jm++; if (calView.jm > 12) { calView.jm = 1; calView.jy++; } renderCalendar(); });
+      document.getElementById('btnTodayMonth').addEventListener('click', () => { calView = getCurrentJalali(); selectedLogDate = getTehranDateStr(); renderCalendar(); loadDayReport(); });
+      document.getElementById('jalaliCalendarGrid').addEventListener('click', (e) => {
+        const d = e.target.closest('[data-cal-date]');
+        if (d) { selectedLogDate = d.dataset.calDate; renderCalendar(); loadDayReport(); }
+      });
+      document.getElementById('btnSaveReport').addEventListener('click', () => {
+        state.dailyLogs[selectedLogDate] = {
+          studyMinutes: Number(document.getElementById('repStudyMin').value || 0),
+          testCount: Number(document.getElementById('repTestCount').value || 0),
+          subjectsText: document.getElementById('repSubjects').value.trim(),
+          reportText: document.getElementById('repText').value.trim(),
+          dailyNote: document.getElementById('repNote').value.trim()
+        };
+        saveState(); showToast('گزارش ذخیره شد.');
+      });
+      document.getElementById('btnDeleteReport').addEventListener('click', () => { delete state.dailyLogs[selectedLogDate]; saveState(); showToast('گزارش حذف شد.'); });
+
+      // Planner & Mistakes
+      document.getElementById('tabPlanner').addEventListener('click', () => {
+        document.getElementById('tabPlanner').classList.add('active');
+        document.getElementById('tabMistakes').classList.remove('active');
+        document.getElementById('plannerSubView').style.display = 'block';
+        document.getElementById('mistakesSubView').style.display = 'none';
+      });
+      document.getElementById('tabMistakes').addEventListener('click', () => {
+        document.getElementById('tabMistakes').classList.add('active');
+        document.getElementById('tabPlanner').classList.remove('active');
+        document.getElementById('mistakesSubView').style.display = 'block';
+        document.getElementById('plannerSubView').style.display = 'none';
+      });
+      document.getElementById('btnAddTask').addEventListener('click', () => {
+        state.tasks.push({
+          id: 'tk-' + Date.now(),
+          subjectName: document.getElementById('taskSubject').value,
+          topic: document.getElementById('taskTopic').value.trim(),
+          dayOfWeek: Number(document.getElementById('taskDayOfWeek').value),
+          targetMinutes: Number(document.getElementById('taskDuration').value || 60),
+          targetTests: Number(document.getElementById('taskTests').value || 0),
+          completed: false
+        });
+        document.getElementById('taskTopic').value = '';
+        saveState(); showToast('فعالیت افزوده شد.');
+      });
+      document.getElementById('filterPlanDay').addEventListener('change', renderTasks);
+      document.getElementById('tasksList').addEventListener('click', (e) => {
+        const cb = e.target.closest('[data-toggle-task]');
+        if (cb) { const t = state.tasks.find(x => x.id === cb.dataset.toggleTask); if (t) { t.completed = cb.checked; saveState(); } }
+        const dl = e.target.closest('[data-del-task]');
+        if (dl) { state.tasks = state.tasks.filter(x => x.id !== dl.dataset.delTask); saveState(); }
+      });
+
+      document.getElementById('btnAddMistake').addEventListener('click', () => {
+        const q = document.getElementById('mistakeQuestion').value.trim();
+        if (!q) return;
+        state.mistakes.unshift({
+          id: 'm-' + Date.now(),
+          subjectName: document.getElementById('mistakeSubject').value,
+          topic: document.getElementById('mistakeTopic').value.trim(),
+          questionDesc: q,
+          cause: document.getElementById('mistakeCause').value.trim(),
+          solutionNote: document.getElementById('mistakeSolution').value.trim()
+        });
+        document.getElementById('mistakeQuestion').value = '';
+        saveState(); showToast('اشتباه ثبت شد.');
+      });
+      document.getElementById('mistakesList').addEventListener('click', (e) => {
+        const dl = e.target.closest('[data-del-mistake]');
+        if (dl) { state.mistakes = state.mistakes.filter(x => x.id !== dl.dataset.delMistake); saveState(); }
+      });
+
+      // Backup & Exams & AI
+      document.getElementById('btnExportJson').addEventListener('click', () => {
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' }));
+        a.download = `masir-ghabooli-${getTehranDateStr()}.json`;
+        a.click();
+      });
+      document.getElementById('btnImportJsonTrigger').addEventListener('click', () => document.getElementById('importJsonInput').click());
+      document.getElementById('importJsonInput').addEventListener('change', (ev) => {
+        const f = ev.target.files?.[0]; if (!f) return;
+        const r = new FileReader();
+        r.onload = () => { try { state = { ...initState(), ...JSON.parse(r.result) }; saveState(); showToast('بازیابی انجام شد.'); } catch (e) { showToast('فایل نامعتبر است.'); } };
+        r.readAsText(f);
+      });
+      document.getElementById('btnSaveSb').addEventListener('click', () => {
+        sbConfig = { url: document.getElementById('sbUrlInput').value.trim(), anonKey: document.getElementById('sbAnonInput').value.trim() };
+        try { localStorage.setItem(CONFIG_KEY, JSON.stringify(sbConfig)); } catch (e) {}
+        showToast('تنظیمات Supabase ذخیره شد.');
+      });
+      document.getElementById('btnAddExam').addEventListener('click', () => {
+        const name = document.getElementById('examName').value.trim(); if (!name) return;
+        state.exams.unshift({ name, date: document.getElementById('examDate').value.trim(), taraz: document.getElementById('examTaraz').value });
+        document.getElementById('examName').value = '';
+        saveState(); showToast('آزمون ثبت شد.');
+      });
+      document.getElementById('btnSendAi').addEventListener('click', async () => {
+        const inp = document.getElementById('aiPromptInput'), txt = inp.value.trim(); if (!txt) return; inp.value = '';
+        const box = document.getElementById('chatBox');
+        box.innerHTML += `<div class="msg user">${escapeHtml(txt)}</div>`;
+        const bot = document.createElement('div'); bot.className = 'msg assistant'; bot.textContent = 'در حال بررسی...'; box.appendChild(bot);
+        try {
+          const res = await fetch('/api/assistant', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: [{ role: 'user', content: txt }] }) });
+          const d = await res.json();
+          bot.textContent = (res.ok && d.ok && d.reply) ? d.reply : (d.message || 'سرویس هوش مصنوعی در سمت سرور هنوز تنظیم نشده است.');
+        } catch (e) {
+          bot.textContent = 'اتصال به سرور دستیار برقرار نشد؛ کلید API باید فقط در محیط سرور تنظیم شود.';
+        }
+      });
+
+      document.getElementById('sbUrlInput').value = sbConfig.url || '';
+      document.getElementById('sbAnonInput').value = sbConfig.anonKey || '';
+      renderAll();
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+      setInterval(tickTimer, 500);
+    })();
+  </script>
+</body>
+</html>
