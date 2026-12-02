@@ -1,0 +1,21 @@
+{
+    "name": "مسیر قبولی | Masir Ghabooli",
+    "short_name": "مسیر قبولی",
+    "description": "سامانه جامع مدیریت مطالعه کنکور، تایمر پومودورو، تقویم شمسی و دفتر اشتباهات",
+    "lang": "fa",
+    "dir": "rtl",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait-primary",
+    "background_color": "#050706",
+    "theme_color": "#050706",
+    "icons": [
+      {
+        "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='44' fill='%23050706'/%3E%3Ccircle cx='96' cy='96' r='62' fill='none' stroke='%2339ff14' stroke-opacity='0.25' stroke-width='10'/%3E%3Cpath d='M96 42 A54 54 0 1 1 45 114' fill='none' stroke='%2339ff14' stroke-width='12' stroke-linecap='round'/%3E%3Ctext x='96' y='108' font-family='sans-serif' font-size='44' font-weight='bold' fill='%2339ff14' text-anchor='middle'%3Eم%3C/text%3E%3C/svg%3E",
+        "sizes": "192x192",
+        "type": "image/svg+xml",
+        "purpose": "any maskable"
+      }
+    ]
+  }

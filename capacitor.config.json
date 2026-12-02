@@ -1,0 +1,10 @@
+{
+  "appId": "com.masirghabooli.app",
+  "appName": "masir ghabooli",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  },
+  "npmClient": "npm"
+}
